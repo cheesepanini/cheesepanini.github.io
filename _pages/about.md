@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-**Shaohui Li (李劭辉)** is a ZJU100 Young Professor (Hundred Talents Program Research Fellow) and Ph.D. Supervisor at the College of Information Science & Electronic Engineering, Zhejiang University. His research interests mainly include **video and image coding**, **signal processing**, and **multi-agent systems**. Currently, he is leading a National Natural Science Foundation of China (NSFC) Young Scientists Fund project and has participated in multiple major and key NSFC projects. He has received honors such as the Second Prize for Technological Invention from the Chinese Institute of Electronics and the First Prize for Science and Technology Progress from Shanghai Municipality. He was also selected for the 2023 Postdoctoral Innovative Talent Support Program. He has published over 50 papers in relevant journals and conferences including IEEE TSP, IEEE TCSVT, ICLR, ICML, ECCV, etc., and holds over 20 authorized invention patents (including 2 US patents). He co-authored the monograph *Frontier of Artificial Intelligence Development (人工智能发展前沿)* and *Introduction to Artificial Intelligence (人工智能导论)*.
+**Shaohui Li (李劭辉)** is a ZJU100 Young Professor (Hundred Talents Program Research Fellow) and Ph.D. Supervisor at the College of Information Science & Electronic Engineering, Zhejiang University. His research interests mainly include **video and image coding**, **signal processing**, and **multi-agent systems**. Currently, he is leading a National Natural Science Foundation of China (NSFC) Young Scientists Fund project and has participated in multiple major and key NSFC projects. He has received honors such as the Second Prize for Technological Invention from the Chinese Institute of Electronics and the First Prize for Science and Technology Progress from Shanghai Municipality. He was also selected for the 2023 Postdoctoral Innovative Talent Support Program. He has published over 60 papers in relevant journals and conferences including IEEE TSP, IEEE TCSVT, ICLR, ICML, ECCV, etc., and holds over 20 authorized invention patents (including 2 US patents). He co-authored the monograph *Frontiers of Artificial Intelligence Development (人工智能发展前沿)* and *Introduction to Artificial Intelligence (人工智能导论)*.
 
 Research Interests
 ======
@@ -41,16 +41,21 @@ Education
 Publications
 ======
 
+\* Corresponding author.
+
 ### I. Journal Papers
 
 ### 2026
 
+* You He, Jie Zhao, **Shaohui Li**, Mingjun Kong, Shulan Ruan, Lu Zhang, Zhi Li, Dong Wang, Xu Chen, Huchuan Lu. "Generative Artificial Intelligence: Foundations, Models, Applications, and Challenges." *CAAI Transactions on Intelligence Technology (CIT)*, published online Nov. 30, 2026. DOI: 10.1049/cit2.70202.
+* Di Wu, Haiwen Yuan, Jiangyu Niu, Sujun Yan, Zhi Li, **Shaohui Li**, Changshi Xiao, Qiliang Li. "Adaptive Polarization Imaging and Tracking System for UAVs Under Extreme Glare." *IEEE Transactions on Aerospace and Electronic Systems (TAES)*, vol. 62, pp. 21976-21987, 2026. DOI: 10.1109/TAES.2026.3753621.
+* Ruijie Liu, Zhi Li, Yu Liu\*, **Shaohui Li**, You He. "Motion-Adaptive Position Guidance for Visual Object Tracking in Dynamic Scenes." *Chinese Journal of Electronics (CJE)*, vol. 35, no. 6, pp. 2570-2587, Nov. 2026. DOI: 10.23919/cje.2025.00.107. ([Paper](https://cje.ejournal.org.cn/article/doi/10.23919/cje.2025.00.107))
 * Xiaoxuan Fan, Wenrui Dai, **Shaohui Li**, Wen Fei, Chenglin Li, Junni Zou, Hongkai Xiong. "Learned Universal Entropy Coding With Tensor Networks." *IEEE Transactions on Signal Processing (TSP)*, vol. 74, pp. 4402-4418, 2026. DOI: 10.1109/TSP.2026.3733034.
 * Huajie Wang, Zhi Li, **Shaohui Li**, Yuwen Pan, Yu Liu, You He. "Exploiting Historical Knowledge for Source-Free Object Detection via Class Prototype Alignment." *Neurocomputing*, vol. 702, 134714, Nov. 2026. DOI: 10.1016/j.neucom.2026.134714.
 * You He, Huchuan Lu, Dong Wang\*, **Shaohui Li**, Zhi Li, Yang Liu, Jie Zhao, Shulan Ruan. "Vision-Language-Action Models: Current Developments and Frontier Advances (视觉—语言—动作模型发展现状与前沿进展)." *Journal of Image and Graphics (中国图象图形学报)*, vol. 31, no. 6, pp. 1911-1941, 2026. DOI: 10.11834/jig.260042.
-* Lisha Wang, Wenrui Dai, Junni Zou, Ziyang Zheng, **Shaohui Li**, Chenglin Li, Hongkai Xiong. "Gauge Equivariant Capsule Networks." *ACM Transactions on Graphics (TOG)*, 2026. DOI: 10.1145/3840283.
+* Lisha Wang, Wenrui Dai, Junni Zou, Ziyang Zheng, **Shaohui Li**, Chenglin Li, Hongkai Xiong. "Gauge Equivariant Capsule Networks." *ACM Transactions on Graphics (TOG)*, published online Aug. 15, 2026. DOI: 10.1145/3840283.
 * Junyu Zhou, Wenrui Dai, Junni Zou, Ziyang Zheng, **Shaohui Li**, Chenglin Li, Hongkai Xiong. "Learnable Geometric Filter Banks for Multiscale Representation of 3-D Shapes." *IEEE Transactions on Signal Processing (TSP)*, vol. 74, pp. 2983-2999, 2026. DOI: 10.1109/TSP.2026.3707884.
-* Xinyu Peng, Ziyang Zheng, Wenrui Dai, Duoduo Xue, **Shaohui Li**, Chenglin Li, Junni Zou, Hongkai Xiong. "Information-Theoretic Optimization for Task-Adapted Compressed Sensing Magnetic Resonance Imaging." *IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)*, vol. 48, no. 8, pp. 9947-9965, Aug. 2026. DOI: 10.1109/TPAMI.2026.3683201.
+* Xinyu Peng, Ziyang Zheng\*, Wenrui Dai\*, Duoduo Xue, **Shaohui Li**, Chenglin Li, Junni Zou, Hongkai Xiong. "Information-Theoretic Optimization for Task-Adapted Compressed Sensing Magnetic Resonance Imaging." *IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)*, vol. 48, no. 8, pp. 9947-9965, Aug. 2026. DOI: 10.1109/TPAMI.2026.3683201.
 * Shiyu Liu, Wenrui Dai, **Shaohui Li**, Ziyang Zheng, Junni Zou, Hongkai Xiong. "Stable Representation Learning via Generalized Learnable Graph Scattering Transform." *IEEE Transactions on Signal Processing (TSP)*, vol. 74, pp. 701-716, 2026. DOI: 10.1109/TSP.2026.3660885.
 * Xin Li, **Shaohui Li**, Wenrui Dai, Han Li, Nuowen Kan, Chenglin Li, Junni Zou, Hongkai Xiong. "Point Cloud Attribute Compression with Geometry-Aware Lifting-Based Multiscale Networks." *IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)*, vol. 36, no. 1, pp. 1143-1159, Jan. 2026. DOI: 10.1109/TCSVT.2025.3597448.
 * Huajie Wang, Zhi Li, **Shaohui Li**, Yu Liu\*, You He. "Unfolding Sample-Level Difficulty for Adaptive Pseudo-Labeling in Semi-Supervised Learning." *Chinese Journal of Electronics (CJE)*, vol. 35, no. 2, pp. 588-601, Mar. 2026. DOI: 10.23919/cje.2025.00.128.
@@ -69,7 +74,7 @@ Publications
 
 ### 2024
 
-* Xin Li, Wenrui Dai, **Shaohui Li**, Chenglin Li, Junni Zou, Hongkai Xiong. "3-D Point Cloud Attribute Compression with $p$-Laplacian Embedding Graph Dictionary Learning." *IEEE/ACM Transactions on Pattern Analysis and Machine Intelligence (TPAMI)*, vol. 46, no. 2, pp. 975-993, Feb. 2024. DOI: 10.1109/TPAMI.2023.3328377.
+* Xin Li, Wenrui Dai, **Shaohui Li**, Chenglin Li, Junni Zou, Hongkai Xiong. "3-D Point Cloud Attribute Compression with $p$-Laplacian Embedding Graph Dictionary Learning." *IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)*, vol. 46, no. 2, pp. 975-993, Feb. 2024. DOI: 10.1109/TPAMI.2023.3328377.
 * **Shaohui Li**, Wenrui Dai, Yimian Fang, Ziyang Zheng, Wen Fei, Hongkai Xiong, Wei Zhang. "Revisiting Learned Image Compression With Statistical Measurement of Latent Representations." *IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)*, vol. 34, no. 4, pp. 2891-2907, Apr. 2024. DOI: 10.1109/TCSVT.2023.3300316.
 
 ### 2023
@@ -80,7 +85,7 @@ Publications
 
 ### 2021
 
-* **Shaohui Li**, Wenrui Dai, Chenglin Li, Junni Zou, Hongkai Xiong. "Reversible Autoencoder: A CNN-based Nonlinear Lifting Scheme for Image Reconstruction." *IEEE Transactions on Signal Processing (TSP)*, vol. 69, pp. 3117-3131, 2021. DOI: 10.1109/TSP.2021.3082465.
+* **Shaohui Li**, Wenrui Dai\*, Ziyang Zheng, Chenglin Li, Junni Zou, Hongkai Xiong. "Reversible Autoencoder: A CNN-Based Nonlinear Lifting Scheme for Image Reconstruction." *IEEE Transactions on Signal Processing (TSP)*, vol. 69, pp. 3117-3131, 2021. DOI: 10.1109/TSP.2021.3082465.
 
 
 ### II. Conference Papers
@@ -91,14 +96,19 @@ Publications
 
 ### 2026
 
+* Zhiqiang Lu, Zhi Li\*, Di Wu, **Shaohui Li**, Shiwei Wu, Yu Liu. "Formation-Scalable Multi-USV Path Following in Rough Sea States via Reinforcement Learning with Collective Graph." *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)*, Pittsburgh, PA, USA, pp. 10783-10790, Sept. 27-Oct. 1, 2026. DOI: 10.1109/IROS61738.2026.11777097. ([Paper](https://events.infovaya.com/uploads/documents/pdfviewer/37/41/235601-1109.pdf))
+* Songtao Tian, **Shaohui Li**, Yuxin Ke, Zhi Li, Xinlei Chen, Yu Liu. "Adaptive Extrinsic Alignment for Sim-to-Real Depth-Based Mapless Robot Navigation." *IEEE International Conference on Unmanned Systems (ICUS 2026)*, Qingdao, China, pp. 742-747, Sept. 19-20, 2026. DOI: 10.1109/ICUS70319.2026.11800131.
+* Haojiang Zhang, **Shaohui Li**, Yuankun Zeng, Zhi Li, Xinlei Chen, Yu Liu. "Weight-Activation Mixed-Precision Quantization for Collaborative Perception." *IEEE International Conference on Unmanned Systems (ICUS 2026)*, Qingdao, China, pp. 705-710, Sept. 19-20, 2026. DOI: 10.1109/ICUS70319.2026.11800160.
+* Lanfeng Wang, **Shaohui Li**, Zhi Li, Yu Liu. "A Fine-Grained Benchmark for Multi-USV Cooperative Pursuit." *IEEE International Conference on Unmanned Systems (ICUS 2026)*, Qingdao, China, pp. 693-698, Sept. 19-20, 2026. DOI: 10.1109/ICUS70319.2026.11801751.
+* Zhiqiang Lu, Zhi Li, Lanfeng Wang, Shiwei Wu, **Shaohui Li**, Xinlei Chen, Yu Liu. "PATE-D: Predictive Adaptive Triangle Encirclement Distillation for Multi-USV Pursuit Under Limited UAV Communication." *IEEE International Conference on Unmanned Systems (ICUS 2026)*, Qingdao, China, pp. 1524-1529, Sept. 19-20, 2026. DOI: 10.1109/ICUS70319.2026.11801901.
 * Hao Dong, Nuowen Kan, Wenrui Dai, **Shaohui Li**, Ziyang Zheng, Chenglin Li, Junni Zou, Hongkai Xiong. "Error-Resilient Learned Video Compression With Channel Importance-Aware Redundancy Allocation." *IEEE Data Compression Conference (DCC 2026)*, Snowbird, Utah, USA, pp. 432-432, Mar. 24-27, 2026. DOI: 10.1109/DCC66757.2026.00059.
 * Shuoyu Ma, Wenrui Dai, Maida Cao, **Shaohui Li**, Ziyang Zheng, Chenglin Li, Junni Zou, Hongkai Xiong. "Pushing Bit-Width Limits in LLM Quantization With Saliency-Guided Mix-Precision Allocation and Learnable Affine Transformation." *IEEE Data Compression Conference (DCC 2026)*, Snowbird, Utah, USA, pp. 455-455, Mar. 24-27, 2026. DOI: 10.1109/DCC66757.2026.00082.
-* Yuwen Pan, Yuan Wang, **Shaohui Li**, Zhi Li, Yu Liu, You He. "From Attraction to Equilibrium: Physics-Inspired Semantic Gravitons for Zero-Shot Anomaly Detection." *IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026)*, Denver, CO, USA, pp. 35628-35637, Jun. 3-7, 2026. ([Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_From_Attraction_to_Equilibrium_Physics-Inspired_Semantic_Gravitons_for_Zero-Shot_Anomaly_CVPR_2026_paper.html))
-* Zhao-Han Peng, **Shaohui Li**, Zhi Li, Shulan Ruan, Yu Liu, You He. "From Observations to Events: Event-Aware World Model for Reinforcement Learning." *International Conference on Learning Representations (ICLR 2026)*, Rio de Janeiro, Brazil, Apr. 23-25, 2026. ([Paper](https://openreview.net/pdf?id=OWkkFaq1IZ))
+* Yuwen Pan, Yuan Wang, **Shaohui Li**, Zhi Li, Yu Liu\*, You He. "From Attraction to Equilibrium: Physics-Inspired Semantic Gravitons for Zero-Shot Anomaly Detection." *IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026)*, Denver, CO, USA, pp. 35628-35637, Jun. 3-7, 2026. DOI: 10.1109/CVPR54509.2026.03324. ([Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_From_Attraction_to_Equilibrium_Physics-Inspired_Semantic_Gravitons_for_Zero-Shot_Anomaly_CVPR_2026_paper.html))
+* Zhao-Han Peng, **Shaohui Li**, Zhi Li, Shulan Ruan, Yu Liu\*, You He. "From Observations to Events: Event-Aware World Model for Reinforcement Learning." *International Conference on Learning Representations (ICLR 2026)*, Rio de Janeiro, Brazil, Apr. 23-25, 2026. ([Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc09b26b85ab3abb2832bd555a2e4215-Abstract-Conference.html) | [PDF](https://openreview.net/pdf?id=OWkkFaq1IZ))
 
 ### 2025
 
-* Han Li, **Shaohui Li**, Wenrui Dai, Maida Cao, Nuowen Kan, Chenglin Li, Junni Zou, Hongkai Xiong. "On Disentangled Training for Nonlinear Transform in Learned Image Compression." *International Conference on Learning Representations (ICLR 2025)*, Singapore, Apr. 2025.
+* Han Li, **Shaohui Li**\*, Wenrui Dai\*, Maida Cao, Nuowen Kan, Chenglin Li, Junni Zou, Hongkai Xiong. "On Disentangled Training for Nonlinear Transform in Learned Image Compression." *International Conference on Learning Representations (ICLR 2025)*, Singapore, Apr. 2025. ([Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/805c06617d2b643278936daadfde4280-Abstract-Conference.html))
 * Haolin Luan, Shuoyu Ma, **Shaohui Li**\*, Wenrui Dai, Nuowen Kan, Chenglin Li, Junni Zou, Hongkai Xiong. "Efficient Conditional Entropy Coding for Learned Progressive Image and Video Compression." *IEEE International Conference on Visual Communications and Image Processing (VCIP 2025)*, Klagenfurt, Austria, pp. 1-5, Dec. 1-4, 2025. DOI: 10.1109/VCIP67698.2025.11396855.
 * Yuhui Du, Nuowen Kan, Chenglin Li, Junni Zou, Ziyang Zheng, **Shaohui Li**, Wenrui Dai, Qingli Li, Hongkai Xiong. "Learning to Optimize Low-Latency Live Streaming from Expertise: An Offline Meta-Reinforcement Learning Approach." *IEEE International Conference on Visual Communications and Image Processing (VCIP 2025)*, Klagenfurt, Austria, pp. 1-5, Dec. 1-4, 2025. DOI: 10.1109/VCIP67698.2025.11396796.
 * Yuankun Zeng, **Shaohui Li**, Zhi Li, Shulan Ruan, Yu Liu\*, You He. "Communication-Efficient Collaborative Perception with Semantic and Statistical Compression." *Chinese Conference on Pattern Recognition and Computer Vision (PRCV 2025)*, Shanghai, China, pp. 270-283, Oct. 16-19, 2025. DOI: 10.1007/978-981-95-5740-0_19.
@@ -107,14 +117,15 @@ Publications
 
 ### 2024
 
-* Han Li, **Shaohui Li**, Shuangrui Ding, Wenrui Dai, Maida Cao, Chenglin Li, Junni Zou, Hongkai Xiong. "Image Compression for Machine and Human Vision With Spatial-Frequency Adaptation." *European Conference on Computer Vision (ECCV 2024)*, MiCo Milano, Italy, pp. 382-399, Oct. 2024. DOI: 10.1007/978-3-031-72983-6_22.
-* Han Li, **Shaohui Li**, Wenrui Dai, Chenglin Li, Junni Zou, Hongkai Xiong. "Frequency-Aware Transformer for Learned Image Compression." *International Conference on Learning Representations (ICLR 2024)*, Vienna, Austria, May 2024.
+* Han Li, **Shaohui Li**\*, Shuangrui Ding, Wenrui Dai\*, Maida Cao, Chenglin Li, Junni Zou, Hongkai Xiong. "Image Compression for Machine and Human Vision With Spatial-Frequency Adaptation." *European Conference on Computer Vision (ECCV 2024)*, MiCo Milano, Italy, pp. 382-399, Oct. 2024. DOI: 10.1007/978-3-031-72983-6_22. ([Paper](https://link.springer.com/chapter/10.1007/978-3-031-72983-6_22))
+* Han Li, **Shaohui Li**\*, Wenrui Dai\*, Chenglin Li, Junni Zou, Hongkai Xiong. "Frequency-Aware Transformer for Learned Image Compression." *International Conference on Learning Representations (ICLR 2024)*, Vienna, Austria, May 2024. ([Paper](https://proceedings.iclr.cc/paper_files/paper/2024/hash/81a0a519bf7ef7757ff46df2065e7051-Abstract-Conference.html))
 * Maida Cao, Wenrui Dai, **Shaohui Li**, Han Li, Chenglin Li, Junni Zou, Hongkai Xiong. "Entropy Relaxed Lattice Vector Quantization for Learned Image Compression." *IEEE Data Compression Conference (DCC 2024)*, Snowbird, Utah, USA, pp. 548-548, Mar. 19-22, 2024. DOI: 10.1109/DCC58796.2024.00065.
-* Nantian He, **Shaohui Li**, Zhi Li, Yu Liu\*, You He. "ReDiffuser: Reliable Decision-Making Using a Diffuser with Confidence Estimation." *International Conference on Machine Learning (ICML 2024)*, Vienna, Austria, pp. 17921-17933, July 21-27, 2024. DOI: 10.5555/3692070.3692787.
-* Runqi Yang, Yu Liu\*, Zhi Li, **Shaohui Li**, Likang Wu. "Rethinking Offline Reinforcement Learning for Sequential Recommendation from A Pair-Wise Q-Learning Perspective." *International Joint Conference on Neural Networks (IJCNN 2024)*, Yokohama, Japan, Jun. 30-Jul. 5, 2024. DOI: 10.1109/IJCNN60899.2024.10650400.
+* Nantian He, **Shaohui Li**, Zhi Li, Yu Liu\*, You He. "ReDiffuser: Reliable Decision-Making Using a Diffuser with Confidence Estimation." *International Conference on Machine Learning (ICML 2024)*, Vienna, Austria, pp. 17921-17933, July 21-27, 2024. DOI: 10.5555/3692070.3692787. ([Paper](https://proceedings.mlr.press/v235/he24e.html))
+* Runqi Yang, Yu Liu\*, Zhi Li, **Shaohui Li**, Likang Wu. "Rethinking Offline Reinforcement Learning for Sequential Recommendation from A Pair-Wise Q-Learning Perspective." *International Joint Conference on Neural Networks (IJCNN 2024)*, Yokohama, Japan, pp. 1-9, Jun. 30-Jul. 5, 2024. DOI: 10.1109/IJCNN60899.2024.10650400.
 * Shixin Hong, Yu Liu\*, Zhi Li, **Shaohui Li**, You He. "Multi-agent Collaborative Perception via Motion-aware Robust Communication Network." *IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2024)*, Seattle, USA, pp. 15301-15310, Jun. 17-21, 2024. DOI: 10.1109/CVPR52733.2024.01449.
 * Weibo Jiang, **Shaohui Li**, Zhi Li, Yuxin Ke, Zhizhuo Jiang, Yaowen Li, Yu Liu\*. "Dual-Policy-Guided Offline Reinforcement Learning with Optimal Stopping." *International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2024)*, Auckland, New Zealand, pp. 2315-2317, May 6-10, 2024. DOI: 10.65109/OTAP7856.
 * Danxu Li, Zhi Li\*, **Shaohui Li**, Huajie Wang, Yu Liu\*. "Formation Navigation with Relative Distance Maintenance in Obstacle Environments." *First Aerospace Frontiers Conference (AFC 2024)*, Xi'an, China, April 2024. DOI: 10.1117/12.3032687. (Oral)
+* Dongfan Tang, Zhi Li, **Shaohui Li**, Yu Liu. "Enhancing USV Station Keeping via Improved Maximum Entropy Deep Reinforcement Learning." *IEEE International Conference on Unmanned Systems (ICUS 2024)*, Nanjing, China, pp. 1435-1440, Oct. 18-20, 2024. DOI: 10.1109/ICUS61736.2024.10839758.
 
 ### 2023
 
@@ -148,6 +159,6 @@ Publications
 
 ### III. Books
 
-* You He, **Shaohui Li**, Zhi Li. "Introduction to Artificial Intelligence." Beijing: Tsinghua University Press, July 2026. ([JD Link](https://item.jd.com/14736799.html))
+* You He, **Shaohui Li**, Zhi Li, et al. "Introduction to Artificial Intelligence (人工智能导论)." Beijing: Tsinghua University Press, June 2026. ISBN 9787302720041. ([Publisher](https://www.tup.tsinghua.edu.cn/booksCenter/book_11714501.html) | [JD Link](https://item.jd.com/14736799.html))
 
-* You He, Huchuan Lu, Dong Wang, Zhi Li, Xu Chen, **Shaohui Li**. "Frontiers of Artificial Intelligence Development." Beijing: Tsinghua University Press, October 2025. ([JD Link](https://item.jd.com/14539183.html))
+* You He, Huchuan Lu, Dong Wang, Zhi Li, Xu Chen, **Shaohui Li**. "Frontiers of Artificial Intelligence Development (人工智能发展前沿)." Beijing: Tsinghua University Press, October 2025. ISBN 9787302702849. ([Publisher](https://www.tup.tsinghua.edu.cn/booksCenter/book_11066801.html) | [JD Link](https://item.jd.com/14539183.html))
