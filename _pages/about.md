@@ -42,7 +42,7 @@ Education
 
 [View all publications]({{ '/publications/' | relative_url }}) · \* Corresponding author.
 
-## Conference Papers (CCF A)
+## Conference Papers
 
 {% include papers.html category="conferences" selected="yes" %}
 

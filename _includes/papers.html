@@ -1,6 +1,5 @@
 {% capture paper_list %}
-{% comment %}CCF 7th edition (2026), A-ranked venues represented in this collection.{% endcomment %}
-{% assign ccf_a = "AAAI,CVPR,ICLR,ICML" | split: "," %}
+{% assign selected_conferences = "AAAI,CVPR,ECCV,ICLR,ICML" | split: "," %}
 {% assign papers = site.data.papers[include.category] %}
 {% assign previous_year = nil %}
 {% if include.selected %}<ul>{% endif %}
@@ -8,7 +7,7 @@
   {% if include.selected %}
     {% assign abbreviation = item.venue | split: "(" | last | remove: ")" | split: " " | first %}
     {% if include.category == "conferences" %}
-      {% unless ccf_a contains abbreviation %}{% continue %}{% endunless %}
+      {% unless selected_conferences contains abbreviation %}{% continue %}{% endunless %}
     {% else %}
       {% unless item.venue contains "IEEE Transactions on " or item.venue contains "ACM Transactions on " or item.venue contains "IEEE/ASME Transactions on " %}{% continue %}{% endunless %}
     {% endif %}
