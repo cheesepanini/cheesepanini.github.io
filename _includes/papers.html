@@ -10,6 +10,8 @@
       {% unless selected_conferences contains abbreviation %}{% continue %}{% endunless %}
     {% else %}
       {% unless item.venue contains "IEEE Transactions on " or item.venue contains "ACM Transactions on " or item.venue contains "IEEE/ASME Transactions on " %}{% continue %}{% endunless %}
+      {% assign first_three = item.authors | split: "," | slice: 0, 3 | join: "," %}
+      {% unless first_three contains "**Shaohui Li**" %}{% continue %}{% endunless %}
     {% endif %}
   {% elsif previous_year != item.year %}
     {% if previous_year %}</ul>{% endif %}
