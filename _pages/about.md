@@ -85,6 +85,10 @@ Publications
 
 ### II. Conference Papers
 
+### 2027
+
+* Shutong Wei, **Shaohui Li**, Zhao-Han Peng, Nuowen Kan, Zhi Li, You He. "LACoDe: A Learning-Augmented Scalable Multi-Agent Path Finding Solver with Conflict Decomposition." *AAAI Conference on Artificial Intelligence (AAAI 2027)*, Montréal, Canada, Feb. 16-23, 2027. (Oral)
+
 ### 2026
 
 * Hao Dong, Nuowen Kan, Wenrui Dai, **Shaohui Li**, Ziyang Zheng, Chenglin Li, Junni Zou, Hongkai Xiong. "Error-Resilient Learned Video Compression With Channel Importance-Aware Redundancy Allocation." *IEEE Data Compression Conference (DCC 2026)*, Snowbird, Utah, USA, pp. 432-432, Mar. 24-27, 2026. DOI: 10.1109/DCC66757.2026.00059.
