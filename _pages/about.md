@@ -87,7 +87,7 @@ Publications
 
 ### 2027
 
-* Shutong Wei, **Shaohui Li**, Zhao-Han Peng, Nuowen Kan, Zhi Li, You He. "LACoDe: A Learning-Augmented Scalable Multi-Agent Path Finding Solver with Conflict Decomposition." *AAAI Conference on Artificial Intelligence (AAAI 2027)*, Montréal, Canada, Feb. 16-23, 2027. (Oral)
+* Shutong Wei, **Shaohui Li**\*, Zhao-Han Peng, Nuowen Kan, Zhi Li, You He\*. "LACoDe: A Learning-Augmented Scalable Multi-Agent Path Finding Solver with Conflict Decomposition." *AAAI Conference on Artificial Intelligence (AAAI 2027)*, Montréal, Canada, Feb. 16-23, 2027. (Oral)
 
 ### 2026
 
