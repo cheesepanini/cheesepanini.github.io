@@ -1,0 +1,473 @@
+# Keep each section in reverse chronological order. Authors use Markdown.
+# The venue abbreviation in parentheses is used on the homepage.
+journals:
+  - year: 2026
+    authors: "You He, Jie Zhao, **Shaohui Li**, Mingjun Kong, Shulan Ruan, Lu Zhang, Zhi Li, Dong Wang, Xu Chen, Huchuan Lu"
+    title: "Generative Artificial Intelligence: Foundations, Models, Applications, and Challenges"
+    venue: "CAAI Transactions on Intelligence Technology (CIT)"
+    details: "published online Nov. 30, 2026."
+    doi: "10.1049/cit2.70202"
+
+  - year: 2026
+    authors: "Di Wu, Haiwen Yuan, Jiangyu Niu, Sujun Yan, Zhi Li, **Shaohui Li**, Changshi Xiao, Qiliang Li"
+    title: "Adaptive Polarization Imaging and Tracking System for UAVs Under Extreme Glare"
+    venue: "IEEE Transactions on Aerospace and Electronic Systems (TAES)"
+    details: "vol. 62, pp. 21976-21987, 2026."
+    doi: "10.1109/TAES.2026.3753621"
+
+  - year: 2026
+    authors: "Ruijie Liu, Zhi Li, Yu Liu\\*, **Shaohui Li**, You He"
+    title: "Motion-Adaptive Position Guidance for Visual Object Tracking in Dynamic Scenes"
+    venue: "Chinese Journal of Electronics (CJE)"
+    details: "vol. 35, no. 6, pp. 2570-2587, Nov. 2026."
+    doi: "10.23919/cje.2025.00.107"
+    paper: "https://cje.ejournal.org.cn/article/doi/10.23919/cje.2025.00.107"
+
+  - year: 2026
+    authors: "Xiaoxuan Fan, Wenrui Dai, **Shaohui Li**, Wen Fei, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Learned Universal Entropy Coding With Tensor Networks"
+    venue: "IEEE Transactions on Signal Processing (TSP)"
+    details: "vol. 74, pp. 4402-4418, 2026."
+    doi: "10.1109/TSP.2026.3733034"
+
+  - year: 2026
+    authors: "Huajie Wang, Zhi Li, **Shaohui Li**, Yuwen Pan, Yu Liu, You He"
+    title: "Exploiting Historical Knowledge for Source-Free Object Detection via Class Prototype Alignment"
+    venue: "Neurocomputing"
+    details: "vol. 702, 134714, Nov. 2026."
+    doi: "10.1016/j.neucom.2026.134714"
+
+  - year: 2026
+    authors: "You He, Huchuan Lu, Dong Wang\\*, **Shaohui Li**, Zhi Li, Yang Liu, Jie Zhao, Shulan Ruan"
+    title: "Vision-Language-Action Models: Current Developments and Frontier Advances (视觉—语言—动作模型发展现状与前沿进展)"
+    venue: "Journal of Image and Graphics (中国图象图形学报)"
+    details: "vol. 31, no. 6, pp. 1911-1941, 2026."
+    doi: "10.11834/jig.260042"
+
+  - year: 2026
+    authors: "Lisha Wang, Wenrui Dai, Junni Zou, Ziyang Zheng, **Shaohui Li**, Chenglin Li, Hongkai Xiong"
+    title: "Gauge Equivariant Capsule Networks"
+    venue: "ACM Transactions on Graphics (TOG)"
+    details: "published online Aug. 15, 2026."
+    doi: "10.1145/3840283"
+
+  - year: 2026
+    authors: "Junyu Zhou, Wenrui Dai, Junni Zou, Ziyang Zheng, **Shaohui Li**, Chenglin Li, Hongkai Xiong"
+    title: "Learnable Geometric Filter Banks for Multiscale Representation of 3-D Shapes"
+    venue: "IEEE Transactions on Signal Processing (TSP)"
+    details: "vol. 74, pp. 2983-2999, 2026."
+    doi: "10.1109/TSP.2026.3707884"
+
+  - year: 2026
+    authors: "Xinyu Peng, Ziyang Zheng\\*, Wenrui Dai\\*, Duoduo Xue, **Shaohui Li**, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Information-Theoretic Optimization for Task-Adapted Compressed Sensing Magnetic Resonance Imaging"
+    venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)"
+    details: "vol. 48, no. 8, pp. 9947-9965, Aug. 2026."
+    doi: "10.1109/TPAMI.2026.3683201"
+
+  - year: 2026
+    authors: "Shiyu Liu, Wenrui Dai, **Shaohui Li**, Ziyang Zheng, Junni Zou, Hongkai Xiong"
+    title: "Stable Representation Learning via Generalized Learnable Graph Scattering Transform"
+    venue: "IEEE Transactions on Signal Processing (TSP)"
+    details: "vol. 74, pp. 701-716, 2026."
+    doi: "10.1109/TSP.2026.3660885"
+
+  - year: 2026
+    authors: "Xin Li, **Shaohui Li**, Wenrui Dai, Han Li, Nuowen Kan, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Point Cloud Attribute Compression with Geometry-Aware Lifting-Based Multiscale Networks"
+    venue: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)"
+    details: "vol. 36, no. 1, pp. 1143-1159, Jan. 2026."
+    doi: "10.1109/TCSVT.2025.3597448"
+
+  - year: 2026
+    authors: "Huajie Wang, Zhi Li, **Shaohui Li**, Yu Liu\\*, You He"
+    title: "Unfolding Sample-Level Difficulty for Adaptive Pseudo-Labeling in Semi-Supervised Learning"
+    venue: "Chinese Journal of Electronics (CJE)"
+    details: "vol. 35, no. 2, pp. 588-601, Mar. 2026."
+    doi: "10.23919/cje.2025.00.128"
+
+  - year: 2026
+    authors: "Huajie Wang, Zhi Li\\*, **Shaohui Li**, Yu Liu\\*, You He"
+    title: "Low-confidence Pseudo-label Decoupling Exploration for Source Free Object Detection"
+    venue: "IEEE Signal Processing Letters (SPL)"
+    details: "vol. 33, pp. 908-912, 2026."
+    doi: "10.1109/LSP.2026.3652962"
+
+  - year: 2025
+    authors: "Maida Cao, Wenrui Dai, **Shaohui Li**, Chenglin Li, Junni Zou, Weisheng Hu, Hongkai Xiong"
+    title: "Generative Probabilistic Entropy Modeling with Conditional Diffusion for Learned Image Compression"
+    venue: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)"
+    details: "vol. 35, no. 9, pp. 9443-9459, Sept. 2025."
+    doi: "10.1109/TCSVT.2025.3551780"
+
+  - year: 2025
+    authors: "**Shaohui Li**, Wenrui Dai, Nuowen Kan, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Learnable Non-uniform Quantization with Sampling-based Optimization for Variable-Rate Learned Image Compression"
+    venue: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)"
+    details: "vol. 35, no. 8, pp. 8314-8329, Aug. 2025."
+    doi: "10.1109/TCSVT.2025.3546765"
+
+  - year: 2025
+    authors: "**Shaohui Li**, Shuoyu Ma, Wenrui Dai, Nuowen Kan, Fan Cheng, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Task-Adapted Learnable Embedded Quantization for Scalable Human-Machine Image Compression"
+    venue: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)"
+    details: "vol. 35, no. 5, pp. 4768-4783, May 2025."
+    doi: "10.1109/TCSVT.2025.3525664"
+
+  - year: 2025
+    authors: "Maida Cao, Wenrui Dai, **Shaohui Li**, Chenglin Li, Junni Zou, Ying Chen, Hongkai Xiong"
+    title: "End-to-End Optimized Image Compression with Deep Gaussian Process Regression"
+    venue: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)"
+    details: "vol. 35, no. 4, pp. 3770-3785, Apr. 2025."
+    doi: "10.1109/TCSVT.2022.3209661"
+
+  - year: 2025
+    authors: "Hao Dong, **Shaohui Li**, Nuowen Kan, Ziyang Zheng, Wenrui Dai, Hongkai Xiong"
+    title: "Research on Joint Source-Channel Coding Method Based on Deep Compressive Sensing (基于深度压缩感知的联合信源信道编码方法研究)"
+    venue: "Acta Electronica Sinica (电子学报)"
+    details: "vol. 53, no. 7, pp. 2178-2192, 2025."
+    doi: "10.12263/DZXB.20250002"
+
+  - year: 2025
+    authors: "You He, Shulan Ruan\\*, Dong Wang\\*, Huchuan Lu, Zhi Li, Yang Liu, Xu Chen, **Shaohui Li**, Jie Zhao, Jiaxuan Liang"
+    title: "Intelligent Decision-Making Driven by Large AI Models: Progress, Challenges and Prospects"
+    venue: "CAAI Transactions on Intelligence Technology (CIT)"
+    details: "vol. 10, no. 6, pp. 1573-1592, Dec. 2025."
+    doi: "10.1049/CIT2.70084"
+
+  - year: 2025
+    authors: "Baihui Xiao, Shulan Ruan\\*, Zhi Li, **Shaohui Li**, Yu Liu, Xiu Li, You He"
+    title: "Improving Radar-Camera Fusion for 3D Object Detection via Eliciting Knowledge From Foundation Model"
+    venue: "IEEE/ASME Transactions on Mechatronics (TMech)"
+    details: "vol. 30, no. 6, pp. 4216-4225, Dec. 2025."
+    doi: "10.1109/TMECH.2025.3584379"
+
+  - year: 2025
+    authors: "Yuxin Ke, **Shaohui Li**, Zhi Li, Haoran Li, Yu Liu\\*, You He"
+    title: "ArenaSim: A High-Performance Simulation Platform for Multi-Robot Self-Play Learning"
+    venue: "IEEE Robotics and Automation Letters (RAL)"
+    details: "vol. 10, no. 6, pp. 5497-5504, June 2025."
+    doi: "10.1109/LRA.2025.3557224"
+
+  - year: 2024
+    authors: "Xin Li, Wenrui Dai, **Shaohui Li**, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "3-D Point Cloud Attribute Compression with $p$-Laplacian Embedding Graph Dictionary Learning"
+    venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)"
+    details: "vol. 46, no. 2, pp. 975-993, Feb. 2024."
+    doi: "10.1109/TPAMI.2023.3328377"
+
+  - year: 2024
+    authors: "**Shaohui Li**, Wenrui Dai, Yimian Fang, Ziyang Zheng, Wen Fei, Hongkai Xiong, Wei Zhang"
+    title: "Revisiting Learned Image Compression With Statistical Measurement of Latent Representations"
+    venue: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)"
+    details: "vol. 34, no. 4, pp. 2891-2907, Apr. 2024."
+    doi: "10.1109/TCSVT.2023.3300316"
+
+  - year: 2023
+    authors: "Yuehan Xiong, Wenrui Dai, Wen Fei, **Shaohui Li**, Hongkai Xiong"
+    title: "Anisotropic Spherical Scattering Networks via Directional Spin Wavelet"
+    venue: "IEEE Transactions on Signal Processing (TSP)"
+    details: "vol. 71, pp. 2981-2996, 2023."
+    doi: "10.1109/TSP.2023.3304410"
+
+  - year: 2023
+    authors: "**Shaohui Li**, Han Li, Wenrui Dai, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Learned Progressive Image Compression with Dead-Zone Quantizers"
+    venue: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)"
+    details: "vol. 33, no. 6, pp. 2962-2978, June 2023."
+    doi: "10.1109/TCSVT.2022.3229701"
+
+  - year: 2023
+    authors: "Lisha Wang, Chenglin Li, Wenrui Dai, **Shaohui Li**, Junni Zou, Hongkai Xiong"
+    title: "QoE-Driven Adaptive Streaming for Point Clouds"
+    venue: "IEEE Transactions on Multimedia (TMM)"
+    details: "vol. 25, pp. 2543-2558, 2023."
+    doi: "10.1109/TMM.2022.3148585"
+
+  - year: 2021
+    authors: "**Shaohui Li**, Wenrui Dai\\*, Ziyang Zheng, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Reversible Autoencoder: A CNN-Based Nonlinear Lifting Scheme for Image Reconstruction"
+    venue: "IEEE Transactions on Signal Processing (TSP)"
+    details: "vol. 69, pp. 3117-3131, 2021."
+    doi: "10.1109/TSP.2021.3082465"
+
+conferences:
+  - year: 2027
+    authors: "Shutong Wei, **Shaohui Li**\\*, Zhao-Han Peng, Nuowen Kan, Zhi Li, You He\\*"
+    title: "LACoDe: A Learning-Augmented Scalable Multi-Agent Path Finding Solver with Conflict Decomposition"
+    venue: "AAAI Conference on Artificial Intelligence (AAAI 2027)"
+    details: "Montréal, Canada, Feb. 16-23, 2027."
+    presentation: "Oral"
+
+  - year: 2026
+    authors: "Zhiqiang Lu, Zhi Li\\*, Di Wu, **Shaohui Li**, Shiwei Wu, Yu Liu"
+    title: "Formation-Scalable Multi-USV Path Following in Rough Sea States via Reinforcement Learning with Collective Graph"
+    venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)"
+    details: "Pittsburgh, PA, USA, pp. 10783-10790, Sept. 27-Oct. 1, 2026."
+    doi: "10.1109/IROS61738.2026.11777097"
+    paper: "https://events.infovaya.com/uploads/documents/pdfviewer/37/41/235601-1109.pdf"
+
+  - year: 2026
+    authors: "Songtao Tian, **Shaohui Li**, Yuxin Ke, Zhi Li, Xinlei Chen, Yu Liu"
+    title: "Adaptive Extrinsic Alignment for Sim-to-Real Depth-Based Mapless Robot Navigation"
+    venue: "IEEE International Conference on Unmanned Systems (ICUS 2026)"
+    details: "Qingdao, China, pp. 742-747, Sept. 19-20, 2026."
+    doi: "10.1109/ICUS70319.2026.11800131"
+
+  - year: 2026
+    authors: "Haojiang Zhang, **Shaohui Li**, Yuankun Zeng, Zhi Li, Xinlei Chen, Yu Liu"
+    title: "Weight-Activation Mixed-Precision Quantization for Collaborative Perception"
+    venue: "IEEE International Conference on Unmanned Systems (ICUS 2026)"
+    details: "Qingdao, China, pp. 705-710, Sept. 19-20, 2026."
+    doi: "10.1109/ICUS70319.2026.11800160"
+
+  - year: 2026
+    authors: "Lanfeng Wang, **Shaohui Li**, Zhi Li, Yu Liu"
+    title: "A Fine-Grained Benchmark for Multi-USV Cooperative Pursuit"
+    venue: "IEEE International Conference on Unmanned Systems (ICUS 2026)"
+    details: "Qingdao, China, pp. 693-698, Sept. 19-20, 2026."
+    doi: "10.1109/ICUS70319.2026.11801751"
+
+  - year: 2026
+    authors: "Zhiqiang Lu, Zhi Li, Lanfeng Wang, Shiwei Wu, **Shaohui Li**, Xinlei Chen, Yu Liu"
+    title: "PATE-D: Predictive Adaptive Triangle Encirclement Distillation for Multi-USV Pursuit Under Limited UAV Communication"
+    venue: "IEEE International Conference on Unmanned Systems (ICUS 2026)"
+    details: "Qingdao, China, pp. 1524-1529, Sept. 19-20, 2026."
+    doi: "10.1109/ICUS70319.2026.11801901"
+
+  - year: 2026
+    authors: "Hao Dong, Nuowen Kan, Wenrui Dai, **Shaohui Li**, Ziyang Zheng, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Error-Resilient Learned Video Compression With Channel Importance-Aware Redundancy Allocation"
+    venue: "IEEE Data Compression Conference (DCC 2026)"
+    details: "Snowbird, Utah, USA, pp. 432-432, Mar. 24-27, 2026."
+    doi: "10.1109/DCC66757.2026.00059"
+
+  - year: 2026
+    authors: "Shuoyu Ma, Wenrui Dai, Maida Cao, **Shaohui Li**, Ziyang Zheng, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Pushing Bit-Width Limits in LLM Quantization With Saliency-Guided Mix-Precision Allocation and Learnable Affine Transformation"
+    venue: "IEEE Data Compression Conference (DCC 2026)"
+    details: "Snowbird, Utah, USA, pp. 455-455, Mar. 24-27, 2026."
+    doi: "10.1109/DCC66757.2026.00082"
+
+  - year: 2026
+    authors: "Yuwen Pan, Yuan Wang, **Shaohui Li**, Zhi Li, Yu Liu\\*, You He"
+    title: "From Attraction to Equilibrium: Physics-Inspired Semantic Gravitons for Zero-Shot Anomaly Detection"
+    venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026)"
+    details: "Denver, CO, USA, pp. 35628-35637, Jun. 3-7, 2026."
+    doi: "10.1109/CVPR54509.2026.03324"
+    paper: "https://openaccess.thecvf.com/content/CVPR2026/html/Pan_From_Attraction_to_Equilibrium_Physics-Inspired_Semantic_Gravitons_for_Zero-Shot_Anomaly_CVPR_2026_paper.html"
+
+  - year: 2026
+    authors: "Zhao-Han Peng, **Shaohui Li**, Zhi Li, Shulan Ruan, Yu Liu\\*, You He"
+    title: "From Observations to Events: Event-Aware World Model for Reinforcement Learning"
+    venue: "International Conference on Learning Representations (ICLR 2026)"
+    details: "Rio de Janeiro, Brazil, Apr. 23-25, 2026."
+    paper: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc09b26b85ab3abb2832bd555a2e4215-Abstract-Conference.html"
+    pdf: "https://openreview.net/pdf?id=OWkkFaq1IZ"
+
+  - year: 2025
+    authors: "Han Li, **Shaohui Li**\\*, Wenrui Dai\\*, Maida Cao, Nuowen Kan, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "On Disentangled Training for Nonlinear Transform in Learned Image Compression"
+    venue: "International Conference on Learning Representations (ICLR 2025)"
+    details: "Singapore, Apr. 2025."
+    paper: "https://proceedings.iclr.cc/paper_files/paper/2025/hash/805c06617d2b643278936daadfde4280-Abstract-Conference.html"
+
+  - year: 2025
+    authors: "Haolin Luan, Shuoyu Ma, **Shaohui Li**\\*, Wenrui Dai, Nuowen Kan, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Efficient Conditional Entropy Coding for Learned Progressive Image and Video Compression"
+    venue: "IEEE International Conference on Visual Communications and Image Processing (VCIP 2025)"
+    details: "Klagenfurt, Austria, pp. 1-5, Dec. 1-4, 2025."
+    doi: "10.1109/VCIP67698.2025.11396855"
+
+  - year: 2025
+    authors: "Yuhui Du, Nuowen Kan, Chenglin Li, Junni Zou, Ziyang Zheng, **Shaohui Li**, Wenrui Dai, Qingli Li, Hongkai Xiong"
+    title: "Learning to Optimize Low-Latency Live Streaming from Expertise: An Offline Meta-Reinforcement Learning Approach"
+    venue: "IEEE International Conference on Visual Communications and Image Processing (VCIP 2025)"
+    details: "Klagenfurt, Austria, pp. 1-5, Dec. 1-4, 2025."
+    doi: "10.1109/VCIP67698.2025.11396796"
+
+  - year: 2025
+    authors: "Yuankun Zeng, **Shaohui Li**, Zhi Li, Shulan Ruan, Yu Liu\\*, You He"
+    title: "Communication-Efficient Collaborative Perception with Semantic and Statistical Compression"
+    venue: "Chinese Conference on Pattern Recognition and Computer Vision (PRCV 2025)"
+    details: "Shanghai, China, pp. 270-283, Oct. 16-19, 2025."
+    doi: "10.1007/978-981-95-5740-0_19"
+
+  - year: 2025
+    authors: "Yilin Jin, **Shaohui Li**, Zhi Li, Yu Liu\\*"
+    title: "Low-Resolution Hierarchical Training for Efficient 3D Gaussian Splatting"
+    venue: "IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP 2025)"
+    details: "Hyderabad, India, pp. 1-5, Apr. 6-11, 2025."
+    doi: "10.1109/ICASSP49660.2025.10888299"
+
+  - year: 2025
+    authors: "Wenpeng Zhang, **Shaohui Li**, Lanfeng Wang, Yu Liu\\*"
+    title: "Efficient Multi-Agent Reinforcement Learning for Pursuit-Evasion Game of Unmanned Surface Vessels with a Faster Evader"
+    venue: "International Conference on Robotics, Control and Automation (ICRCA 2025)"
+    details: "Shanghai, China, pp. 180-184, Mar. 7-9, 2025."
+    doi: "10.1109/ICRCA64997.2025.11011155"
+
+  - year: 2024
+    authors: "Han Li, **Shaohui Li**\\*, Shuangrui Ding, Wenrui Dai\\*, Maida Cao, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Image Compression for Machine and Human Vision With Spatial-Frequency Adaptation"
+    venue: "European Conference on Computer Vision (ECCV 2024)"
+    details: "MiCo Milano, Italy, pp. 382-399, Oct. 2024."
+    doi: "10.1007/978-3-031-72983-6_22"
+    paper: "https://link.springer.com/chapter/10.1007/978-3-031-72983-6_22"
+
+  - year: 2024
+    authors: "Han Li, **Shaohui Li**\\*, Wenrui Dai\\*, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Frequency-Aware Transformer for Learned Image Compression"
+    venue: "International Conference on Learning Representations (ICLR 2024)"
+    details: "Vienna, Austria, May 2024."
+    paper: "https://proceedings.iclr.cc/paper_files/paper/2024/hash/81a0a519bf7ef7757ff46df2065e7051-Abstract-Conference.html"
+
+  - year: 2024
+    authors: "Maida Cao, Wenrui Dai, **Shaohui Li**, Han Li, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Entropy Relaxed Lattice Vector Quantization for Learned Image Compression"
+    venue: "IEEE Data Compression Conference (DCC 2024)"
+    details: "Snowbird, Utah, USA, pp. 548-548, Mar. 19-22, 2024."
+    doi: "10.1109/DCC58796.2024.00065"
+
+  - year: 2024
+    authors: "Nantian He, **Shaohui Li**, Zhi Li, Yu Liu\\*, You He"
+    title: "ReDiffuser: Reliable Decision-Making Using a Diffuser with Confidence Estimation"
+    venue: "International Conference on Machine Learning (ICML 2024)"
+    details: "Vienna, Austria, pp. 17921-17933, July 21-27, 2024."
+    doi: "10.5555/3692070.3692787"
+    paper: "https://proceedings.mlr.press/v235/he24e.html"
+
+  - year: 2024
+    authors: "Runqi Yang, Yu Liu\\*, Zhi Li, **Shaohui Li**, Likang Wu"
+    title: "Rethinking Offline Reinforcement Learning for Sequential Recommendation from A Pair-Wise Q-Learning Perspective"
+    venue: "International Joint Conference on Neural Networks (IJCNN 2024)"
+    details: "Yokohama, Japan, pp. 1-9, Jun. 30-Jul. 5, 2024."
+    doi: "10.1109/IJCNN60899.2024.10650400"
+
+  - year: 2024
+    authors: "Shixin Hong, Yu Liu\\*, Zhi Li, **Shaohui Li**, You He"
+    title: "Multi-agent Collaborative Perception via Motion-aware Robust Communication Network"
+    venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2024)"
+    details: "Seattle, USA, pp. 15301-15310, Jun. 17-21, 2024."
+    doi: "10.1109/CVPR52733.2024.01449"
+
+  - year: 2024
+    authors: "Weibo Jiang, **Shaohui Li**, Zhi Li, Yuxin Ke, Zhizhuo Jiang, Yaowen Li, Yu Liu\\*"
+    title: "Dual-Policy-Guided Offline Reinforcement Learning with Optimal Stopping"
+    venue: "International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2024)"
+    details: "Auckland, New Zealand, pp. 2315-2317, May 6-10, 2024."
+    doi: "10.65109/OTAP7856"
+
+  - year: 2024
+    authors: "Danxu Li, Zhi Li\\*, **Shaohui Li**, Huajie Wang, Yu Liu\\*"
+    title: "Formation Navigation with Relative Distance Maintenance in Obstacle Environments"
+    venue: "First Aerospace Frontiers Conference (AFC 2024)"
+    details: "Xi'an, China, April 2024."
+    doi: "10.1117/12.3032687"
+    presentation: "Oral"
+
+  - year: 2024
+    authors: "Dongfan Tang, Zhi Li, **Shaohui Li**, Yu Liu"
+    title: "Enhancing USV Station Keeping via Improved Maximum Entropy Deep Reinforcement Learning"
+    venue: "IEEE International Conference on Unmanned Systems (ICUS 2024)"
+    details: "Nanjing, China, pp. 1435-1440, Oct. 18-20, 2024."
+    doi: "10.1109/ICUS61736.2024.10839758"
+
+  - year: 2023
+    authors: "Wenxin Tian, **Shaohui Li**, Wenrui Dai, Cewu Lu, Weisheng Hu, Lin Zhang, Junfeng Du, Hongkai Xiong"
+    title: "Learned Progressive Image Compression With Spatial Autoregression"
+    venue: "IEEE International Conference on Visual Communications and Image Processing (VCIP 2023)"
+    details: "Jeju, Korea, pp. 1-5, Dec. 2023."
+    doi: "10.1109/VCIP59821.2023.10402767"
+
+  - year: 2023
+    authors: "Yimian Fang, Wen Fei, **Shaohui Li**, Wenrui Dai, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Fully Integerized End-to-End Learned Image Compression"
+    venue: "IEEE Data Compression Conference (DCC 2023)"
+    details: "Snowbird, Utah, USA, pp. 337-337, Mar. 21-24, 2023."
+    doi: "10.1109/DCC55655.2023.00049"
+
+  - year: 2023
+    authors: "Ning Gong, Zhi Li, **Shaohui Li**, Yuxin Ke, Zhizhuo Jiang, Yaowen Li, Yu Liu\\*"
+    title: "Multi-agent Perception via Co-attentive Communication Mechanism"
+    venue: "Chinese Conference on Pattern Recognition and Computer Vision (PRCV 2023)"
+    details: "Xiamen, China, pp. 409-421, Oct. 13-15, 2023."
+    doi: "10.1007/978-981-99-8537-1_33"
+
+  - year: 2022
+    authors: "Rulin Huang, **Shaohui Li**, Wenrui Dai, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Improving Optical Flow Inference for Video Colorization"
+    venue: "IEEE International Symposium on Circuits and Systems (ISCAS 2022)"
+    details: "Austin, TX, USA, pp. 3185-3189, May 2022."
+    doi: "10.1109/ISCAS48785.2022.9937932"
+
+  - year: 2022
+    authors: "Maida Cao, Wenrui Dai, **Shaohui Li**, Chenglin Li, Junni Zou, Ying Chen, Hongkai Xiong"
+    title: "Entropy Modeling via Gaussian Process Regression for Learned Image Compression"
+    venue: "IEEE Data Compression Conference (DCC 2022)"
+    details: "Snowbird, Utah, USA, pp. 163-172, Mar. 22-25, 2022."
+    doi: "10.1109/DCC52660.2022.00024"
+    presentation: "Oral Paper"
+
+  - year: 2022
+    authors: "Xin Li, Wenrui Dai, **Shaohui Li**, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Graph Dictionary Learning for 3-D Point Cloud Compression"
+    venue: "IEEE Data Compression Conference (DCC 2022)"
+    details: "Snowbird, Utah, USA, pp. 463-463, Mar. 22-25, 2022."
+    doi: "10.1109/DCC52660.2022.00074"
+
+  - year: 2022
+    authors: "Liewen Liao, **Shaohui Li**, Jixiang Luo, Wenrui Dai, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Efficient Decoder for Learned Image Compression via Structured Pruning"
+    venue: "IEEE Data Compression Conference (DCC 2022)"
+    details: "Snowbird, Utah, USA, pp. 464-464, Mar. 22-25, 2022."
+    doi: "10.1109/DCC52660.2022.00075"
+
+  - year: 2022
+    authors: "Rulin Huang, **Shaohui Li**, Wenrui Dai, Jixiang Luo, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Video Compression via Inter-frame Chroma Prediction"
+    venue: "IEEE Data Compression Conference (DCC 2022)"
+    details: "Snowbird, Utah, USA, pp. 457-457, Mar. 22-25, 2022."
+    doi: "10.1109/DCC52660.2022.00068"
+
+  - year: 2021
+    authors: "Liang Yuan, Jixiang Luo, **Shaohui Li**, Wenrui Dai, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Learned Image Compression with Channel-Wise Grouped Context Modeling"
+    venue: "IEEE International Conference on Image Processing (ICIP 2021)"
+    details: "Anchorage, Alaska, USA, pp. 2099-2103, Sept. 2021."
+    doi: "10.1109/ICIP42928.2021.9506076"
+
+  - year: 2021
+    authors: "Jixiang Luo, **Shaohui Li**, Wenrui Dai, De Cheng, Gang Li, Chenglin Li, Junni Zou, Hongkai Xiong"
+    title: "Lossless Compression for Video Streams with Frequency Prediction and Macro Block Merging"
+    venue: "IEEE Data Compression Conference (DCC 2021)"
+    details: "Snowbird, Utah, USA, pp. 353-353, Mar. 2021."
+    doi: "10.1109/DCC50243.2021.00086"
+
+  - year: 2020
+    authors: "**Shaohui Li**, Ziyang Zheng, Wenrui Dai, Junni Zou, Hongkai Xiong"
+    title: "REV-AE: A Learned Frame Set for Image Reconstruction"
+    venue: "IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP 2020)"
+    details: "Barcelona, Spain, pp. 1823-1827, May 2020."
+    doi: "10.1109/ICASSP40776.2020.9053434"
+
+  - year: 2020
+    authors: "Jixiang Luo, **Shaohui Li**, Wenrui Dai, Yuhui Xu, De Cheng, Gang Li, Hongkai Xiong"
+    title: "Noise-to-Compression Variational Autoencoder for Efficient End-to-End Optimized Image Coding"
+    venue: "IEEE Data Compression Conference (DCC 2020)"
+    details: "Snowbird, Utah, USA, pp. 33-42, Mar. 2020."
+    doi: "10.1109/DCC47342.2020.00011"
+
+  - year: 2020
+    authors: "Ziyang Zheng, Shanghong Wang, **Shaohui Li**, Wenrui Dai, Junni Zou, Feifei Li, Hongkai Xiong"
+    title: "DSCR-Net: a Diffractive Sensing and Complex-Valued Reconstruction Network for Compressive Sensing"
+    venue: "IEEE International Symposium on Circuits and Systems (ISCAS 2020)"
+    details: "Sevilla, Spain, pp. 1-5, May 2020."
+    doi: "10.1109/ISCAS45731.2020.9181225"
+
+  - year: 2019
+    authors: "**Shaohui Li**, Ziyang Zheng, Wenrui Dai, Hongkai Xiong"
+    title: "Lossy Image Compression with Filter Bank based Convolutional Networks"
+    venue: "IEEE Data Compression Conference (DCC 2019)"
+    details: "Snowbird, Utah, USA, pp. 23-32, Apr. 2019."
+    doi: "10.1109/DCC.2019.00010"

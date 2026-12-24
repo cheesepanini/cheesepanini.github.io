@@ -1,0 +1,39 @@
+{% capture paper_list %}
+{% comment %}CCF 7th edition (2026), A-ranked venues represented in this collection.{% endcomment %}
+{% assign ccf_a = "AAAI,CVPR,ICLR,ICML" | split: "," %}
+{% assign papers = site.data.papers[include.category] %}
+{% assign previous_year = nil %}
+{% if include.selected %}<ul>{% endif %}
+{% for item in papers %}
+  {% if include.selected %}
+    {% assign abbreviation = item.venue | split: "(" | last | remove: ")" | split: " " | first %}
+    {% if include.category == "conferences" %}
+      {% unless ccf_a contains abbreviation %}{% continue %}{% endunless %}
+    {% else %}
+      {% unless item.venue contains "IEEE Transactions on " or item.venue contains "ACM Transactions on " or item.venue contains "IEEE/ASME Transactions on " %}{% continue %}{% endunless %}
+    {% endif %}
+  {% elsif previous_year != item.year %}
+    {% if previous_year %}</ul>{% endif %}
+    <h3 id="{{ include.category }}-{{ item.year }}">{{ item.year }}</h3>
+    <ul>
+    {% assign previous_year = item.year %}
+  {% endif %}
+  {% assign authors = item.authors | markdownify | remove: "<p>" | remove: "</p>" | strip %}
+  <li>
+    {% if include.selected %}
+      {% assign paper_url = item.paper %}
+      {% if item.doi and paper_url == nil %}{% assign paper_url = item.doi | prepend: "https://doi.org/" %}{% endif %}
+      <strong>{{ abbreviation }} {{ item.year }}{% if item.presentation %} ({{ item.presentation }}){% endif %}</strong>
+      {% if paper_url %}<a href="{{ paper_url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}<br>
+      <small>{{ authors }}</small>
+    {% else %}
+      {{ authors }}. “{{ item.title | escape }}.” <em>{{ item.venue | escape }}</em>, {{ item.details | escape }}
+      {% if item.doi %}DOI: <a href="https://doi.org/{{ item.doi | escape }}">{{ item.doi | escape }}</a>.{% endif %}
+      {% if item.paper %}(<a href="{{ item.paper | escape }}">Paper</a>{% if item.pdf %} | <a href="{{ item.pdf | escape }}">PDF</a>{% endif %}){% endif %}
+      {% if item.presentation %}({{ item.presentation }}){% endif %}
+    {% endif %}
+  </li>
+{% endfor %}
+{% if include.selected or previous_year %}</ul>{% endif %}
+{% endcapture %}
+{{ paper_list | strip_newlines | strip }}
