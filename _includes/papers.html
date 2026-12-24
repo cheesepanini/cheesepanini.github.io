@@ -24,9 +24,14 @@
     {% if include.selected %}
       {% assign paper_url = item.paper %}
       {% if item.doi and paper_url == nil %}{% assign paper_url = item.doi | prepend: "https://doi.org/" %}{% endif %}
-      <strong>{{ abbreviation }} {{ item.year }}{% if item.presentation %} ({{ item.presentation }}){% endif %}</strong>
-      {% if paper_url %}<a href="{{ paper_url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}<br>
-      <small>{{ authors }}</small>
+      {% assign title_html = item.title | escape | replace: '$p$', '<i>p</i>' %}
+      <div class="venue">
+        <b>{{ abbreviation }}</b> {{ item.year }}{% if item.presentation %}<span>{{ item.presentation | escape }}</span>{% endif %}
+      </div>
+      <div class="cite">
+        <h4>{% if paper_url %}<a href="{{ paper_url | escape }}">{{ title_html }}</a>{% else %}{{ title_html }}{% endif %}</h4>
+        <p>{{ authors }}</p>
+      </div>
     {% else %}
       {{ authors }}. “{{ item.title | escape }}.” <em>{{ item.venue | escape }}</em>, {{ item.details | escape }}
       {% if item.doi %}DOI: <a href="https://doi.org/{{ item.doi | escape }}">{{ item.doi | escape }}</a>.{% endif %}
