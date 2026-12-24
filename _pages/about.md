@@ -22,7 +22,7 @@ Join My Team / Opportunities
 ======
 I am always looking for motivated students and researchers to join my team.
 
-1.  **Prospective Ph.D. Students (2027 Cohort):** I welcome applications for the 2027 Ph.D. program. Interested candidates are welcome to contact me to discuss your background and research interests.
+1.  **Prospective Ph.D. Students (2028 and Beyond):** I welcome applications from students planning to start their Ph.D. in 2028 or later. Please feel free to contact me to discuss your background and research interests.
 2.  **Research Interns:** Research opportunities are available for highly motivated undergraduate students interested in my research areas.
 3.  **Postdoctoral Fellows & Research Engineers:** I am continuously recruiting Postdocs and Research Engineers. Colleagues interested in collaboration are strongly encouraged to contact me.
 4.  **Contact:** Please send your CV and a statement of your research interests to: [lishaohui@zju.edu.cn](lishaohui@zju.edu.cn)
