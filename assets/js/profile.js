@@ -48,9 +48,11 @@
       hamburger.focus();
     }
   });
-  menu.querySelector('a[href="#join-my-team--opportunities"]').addEventListener("click", () => {
-    openings.open = true;
-  });
+  if (openings) {
+    menu.querySelector('a[href="#join-my-team--opportunities"]').addEventListener("click", () => {
+      openings.open = true;
+    });
+  }
 
   function filterPapers(value) {
     filters.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.show === value)));

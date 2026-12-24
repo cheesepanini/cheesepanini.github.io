@@ -1,28 +1,61 @@
 ---
-layout: single
+layout: profile
 title: "Publications"
 permalink: /publications/
-author_profile: true
+excerpt: "Journal papers, conference papers and books by Shaohui Li."
 ---
 
-<p>
-  <a href="#i-journal-papers">Journal Papers</a> ·
-  <a href="#ii-conference-papers">Conference Papers</a> ·
-  <a href="#iii-books">Books</a>
-  {% if site.author.googlescholar %} · <a href="{{ site.author.googlescholar }}">Google Scholar</a>{% endif %}
-</p>
-<p>* Corresponding author.</p>
-
-<h2 id="i-journal-papers">I. Journal Papers</h2>
-{% include papers.html category="journals" %}
-
-<h2 id="ii-conference-papers">II. Conference Papers</h2>
-{% include papers.html category="conferences" %}
-
-<h2 id="iii-books">III. Books</h2>
-{% capture books %}
-* You He, **Shaohui Li**, Zhi Li, et al. "Introduction to Artificial Intelligence (人工智能导论)." Beijing: Tsinghua University Press, June 2026. ISBN 9787302720041. ([Publisher](https://www.tup.tsinghua.edu.cn/booksCenter/book_11714501.html) | [JD Link](https://item.jd.com/14736799.html))
-
-* You He, Huchuan Lu, Dong Wang, Zhi Li, Xu Chen, **Shaohui Li**. "Frontiers of Artificial Intelligence Development (人工智能发展前沿)." Beijing: Tsinghua University Press, October 2025. ISBN 9787302702849. ([Publisher](https://www.tup.tsinghua.edu.cn/booksCenter/book_11066801.html) | [JD Link](https://item.jd.com/14539183.html))
-{% endcapture %}
-{{ books | markdownify }}
+<main class="wrap catalogue" id="profile">
+  <div class="line">
+    <h1>Publications</h1>
+    {% if site.author.googlescholar %}
+      <a href="{{ site.author.googlescholar | escape }}">Google Scholar ↗</a>
+    {% endif %}
+  </div>
+  <div class="tools">
+    <div class="filters" role="group" aria-label="Filter publications">
+      <button data-show="all" aria-pressed="true">All <span></span></button>
+      <button data-show="journ" aria-pressed="false">Journals <span></span></button>
+      <button data-show="conf" aria-pressed="false">Conferences <span></span></button>
+      <button data-show="books" aria-pressed="false">Books <span></span></button>
+    </div>
+    <span class="star">* Corresponding author</span>
+  </div>
+  <section class="group" data-kind="journ">
+    <h2 id="i-journal-papers">Journal Papers</h2>
+    {% include papers.html category="journals" %}
+  </section>
+  <section class="group" data-kind="conf">
+    <h2 id="ii-conference-papers">Conference Papers</h2>
+    {% include papers.html category="conferences" %}
+  </section>
+  <section class="group" data-kind="books">
+    <h2 id="iii-books">Books</h2>
+    <ul>
+      <li>
+        <div class="venue"><b>2026</b></div>
+        <div class="cite">
+          <h3><a href="https://www.tup.tsinghua.edu.cn/booksCenter/book_11714501.html">Introduction to Artificial Intelligence (人工智能导论)</a></h3>
+          <p>You He, <strong>Shaohui Li</strong>, Zhi Li, et al.</p>
+          <p class="reference">Beijing: Tsinghua University Press, June 2026. ISBN 9787302720041.</p>
+          <p class="resources">
+            <a href="https://www.tup.tsinghua.edu.cn/booksCenter/book_11714501.html">Publisher</a>
+            <a href="https://item.jd.com/14736799.html">JD Link</a>
+          </p>
+        </div>
+      </li>
+      <li>
+        <div class="venue"><b>2025</b></div>
+        <div class="cite">
+          <h3><a href="https://www.tup.tsinghua.edu.cn/booksCenter/book_11066801.html">Frontiers of Artificial Intelligence Development (人工智能发展前沿)</a></h3>
+          <p>You He, Huchuan Lu, Dong Wang, Zhi Li, Xu Chen, <strong>Shaohui Li</strong></p>
+          <p class="reference">Beijing: Tsinghua University Press, October 2025. ISBN 9787302702849.</p>
+          <p class="resources">
+            <a href="https://www.tup.tsinghua.edu.cn/booksCenter/book_11066801.html">Publisher</a>
+            <a href="https://item.jd.com/14539183.html">JD Link</a>
+          </p>
+        </div>
+      </li>
+    </ul>
+  </section>
+</main>
