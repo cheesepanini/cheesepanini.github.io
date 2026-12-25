@@ -54,11 +54,79 @@
     });
   }
 
+  // Reuse the existing year anchors so links to individual years stay shareable.
+  function setupYearIndex(index) {
+    const links = index.querySelector(".year-links");
+    const select = index.querySelector("select");
+    const entries = [];
+    let current;
+
+    function highlight() {
+      // Several short sections can share the same scroll position at the page end.
+      const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      const active = atEnd
+        ? entries.find(item => item.link.hash === location.hash && item.target.getBoundingClientRect().top >= 0)
+          || (window.scrollY ? entries[entries.length - 1] : entries[0])
+        : entries.findLast(item => item.start.getBoundingClientRect().top <= 140) || entries[0];
+      if (!active || current === active) return;
+      current?.link.removeAttribute("aria-current");
+      current = active;
+      current.link.setAttribute("aria-current", "location");
+      select.value = current.target.id;
+      const top = current.link.offsetTop;
+      const bottom = top + current.link.offsetHeight;
+      if (top < index.scrollTop) index.scrollTop = top;
+      if (bottom > index.scrollTop + index.clientHeight) index.scrollTop = bottom - index.clientHeight;
+    }
+
+    select.addEventListener("change", () => {
+      if (location.hash === "#" + select.value) document.getElementById(select.value).scrollIntoView();
+      else location.hash = select.value;
+    });
+    window.addEventListener("scroll", highlight, { passive: true });
+    window.addEventListener("resize", highlight);
+    window.addEventListener("hashchange", highlight);
+
+    return function refreshYears() {
+      links.replaceChildren();
+      select.replaceChildren();
+      entries.length = 0;
+      groups.forEach(group => {
+        if (group.hidden) return;
+        const button = document.querySelector('[data-show="' + group.dataset.kind + '"]');
+        const name = button.firstChild.textContent.trim();
+        const heading = document.createElement("strong");
+        heading.textContent = name;
+        links.append(heading);
+        group.querySelectorAll(":scope > h3, :scope > ul > li[id]").forEach((target, i) => {
+          const year = target.id.split("-").pop();
+          const count = target.matches("h3") ? target.nextElementSibling.childElementCount : 1;
+          const label = name + " · " + year + " (" + count + ")";
+          const link = document.createElement("a");
+          link.href = "#" + target.id;
+          link.setAttribute("aria-label", label);
+          const total = document.createElement("span");
+          total.textContent = count;
+          link.append(year, total);
+          links.append(link);
+          select.add(new Option(label, target.id));
+          entries.push({ link, target, start: i === 0 ? group : target });
+        });
+      });
+      index.hidden = !entries.length;
+      highlight();
+    };
+  }
+  const index = document.querySelector(".year-index");
+  const refreshYears = index && setupYearIndex(index);
+  refreshYears?.();
+
   function filterPapers(value) {
     filters.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.show === value)));
     groups.forEach(group => {
       group.hidden = value !== "all" && group.dataset.kind !== value;
     });
+    refreshYears?.();
   }
   filters.forEach(button => {
     const type = button.dataset.show;
