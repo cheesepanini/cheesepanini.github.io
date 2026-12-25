@@ -365,7 +365,8 @@ h3 {
   margin-top: 10px;
 }
 .filters {
-  gap: 26px;
+  flex-wrap: wrap;
+  gap: 0 26px;
 }
 .filters button {
   padding: 9px 0 11px;
@@ -414,6 +415,9 @@ h3 {
   grid-template-columns: 148px 1fr;
   gap: 12px;
   padding: 16px 0;
+}
+[data-kind="books"] .cite a {
+  word-break: keep-all;
 }
 .group li + li {
   border-top: 1px solid var(--line);
@@ -720,7 +724,9 @@ footer a:last-child {
     font-size: 13px;
   }
   .filters {
-    gap: 20px;
+    width: 100%;
+    gap: 4px 8px;
+    justify-content: space-between;
   }
   .filters button {
     font-size: 14px;
@@ -798,9 +804,6 @@ footer a:last-child {
 @media (max-width: 359px) {
   nav .brand {
     font-size: 16px;
-  }
-  .filters {
-    gap: 12px;
   }
   h1 span {
     display: block;
@@ -953,16 +956,7 @@ footer a:last-child {
   font-size: 14px;
   overflow-wrap: anywhere;
 }
-.catalogue .filters {
-  flex-wrap: wrap;
-  row-gap: 0;
-}
 @media (max-width: 690px) {
-  .catalogue .filters {
-    width: 100%;
-    gap: 4px 8px;
-    justify-content: space-between;
-  }
   .catalogue .group h2 {
     margin-top: 22px;
   }
@@ -978,10 +972,10 @@ footer a:last-child {
   }
 }
 @media (max-width: 380px) {
-  .catalogue .filters button {
+  .filters button {
     font-size: 13px;
   }
-  .catalogue .filters button span {
+  .filters button span {
     display: block;
   }
 }

@@ -1,0 +1,23 @@
+<ul>
+  {% for book in site.data.books %}
+    <li id="books-{{ book.year }}">
+      <div class="venue"><b>{{ book.year }}</b></div>
+      <div class="cite">
+        {% capture title_link %}<a href="{{ book.publisher | escape }}">{{ book.title | escape }}</a>{% endcapture %}
+        {% if include.selected %}
+          <h4>{{ title_link }}</h4>
+        {% else %}
+          <h3>{{ title_link }}</h3>
+        {% endif %}
+        {{ book.authors | markdownify }}
+        {% unless include.selected %}
+          <p class="reference">{{ book.details | escape }}</p>
+          <p class="resources">
+            <a href="{{ book.publisher | escape }}">Publisher</a>
+            <a href="{{ book.jd | escape }}">JD Link</a>
+          </p>
+        {% endunless %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>

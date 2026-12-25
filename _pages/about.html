@@ -114,14 +114,15 @@ redirect_from:
   </section>
   <section id="publications" class="block">
     <div class="line">
-      <h2>Selected Papers</h2>
+      <h2>Selected Publications</h2>
       <a href="{{ '/publications/' | relative_url }}">View all publications <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
     </div>
     <div class="tools">
-      <div class="filters" role="group" aria-label="Filter selected papers">
+      <div class="filters" role="group" aria-label="Filter selected publications">
         <button data-show="all" aria-pressed="true">All <span></span></button>
         <button data-show="conf" aria-pressed="false">Conferences <span></span></button>
         <button data-show="journ" aria-pressed="false">Journals <span></span></button>
+        <button data-show="books" aria-pressed="false">Books <span></span></button>
       </div>
       <span class="star">* Corresponding author</span>
     </div>
@@ -134,6 +135,10 @@ redirect_from:
         Journal Papers <span>(IEEE and ACM Transactions)</span>
       </h3>
       {% include papers.html category="journals" selected="yes" %}
+    </div>
+    <div class="group" data-kind="books">
+      <h3 id="books">Books</h3>
+      {% include books.html selected="yes" %}
     </div>
   </section>
   <section class="block bg" id="background">
