@@ -48,10 +48,6 @@
             主要从事视频与图像编码、信号处理和多智能体系统研究。
           </p>
           <p>
-            主持国家自然科学基金青年科学基金项目，参与多项国家自然科学基金重大项目和重点项目。
-            2023 年入选博士后创新人才支持计划。
-          </p>
-          <p>
             在 IEEE TSP、IEEE TCSVT、ICLR、ICML、ECCV 等期刊和会议上发表论文 60 余篇，
             获授权发明专利 20 余项，其中美国发明专利 2 项。参与编写《人工智能发展前沿》和《人工智能导论》。
           </p>
@@ -62,13 +58,6 @@
             Zhejiang University. His research interests mainly include
             <strong>video and image coding</strong>, <strong>signal processing</strong>, and
             <strong>multi-agent systems</strong>.
-          </p>
-          <p>
-            Currently, he is leading a National Natural Science Foundation of China (NSFC) Young Scientists
-            Fund project and has participated in multiple major and key NSFC projects.
-          </p>
-          <p>
-            He was selected for the 2023 Postdoctoral Innovative Talent Support Program.
           </p>
           <p>
             He has published over 60 papers in relevant journals and conferences including IEEE TSP, IEEE
@@ -163,28 +152,6 @@
       </div>
     </div>
     {% endif %}
-  </section>
-  <section id="awards" class="block">
-    <h2>{% if page.lang == "zh-CN" %}代表性奖励与荣誉{% else %}Selected Awards &amp; Honors{% endif %}</h2>
-    <ul>
-      {% for award in site.data.awards %}
-        {% capture chinese %}{{ award.zh | escape }}{% if award.suffix %}<span>{{ award.suffix | escape }}</span>{% endif %}{% endcapture %}
-        {% if page.lang == "zh-CN" %}
-          {% assign primary = chinese %}
-          {% assign secondary = award.en | escape %}
-          {% assign other_lang = "en" %}
-        {% else %}
-          {% assign primary = award.en | escape %}
-          {% assign secondary = chinese %}
-          {% assign other_lang = "zh-CN" %}
-        {% endif %}
-        <li>
-          <time>{{ award.year }}</time>
-          {% if award.url %}<a href="{{ award.url | escape }}">{{ primary }}</a>{% else %}<strong>{{ primary }}</strong>{% endif %}
-          <span lang="{{ other_lang }}">{{ secondary }}</span>
-        </li>
-      {% endfor %}
-    </ul>
   </section>
   <section id="publications" class="block">
     <div class="line">

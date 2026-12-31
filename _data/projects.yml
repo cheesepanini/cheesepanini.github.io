@@ -1,0 +1,49 @@
+- period: "2027–2028"
+  zh-CN:
+    title: 基于生物启发式感知的多机器人隐式动作通信理论与方法研究
+    program: 浙江省自然科学基金面上项目
+    role: 项目负责人
+  en:
+    title: Theory and Methodology of Implicit Action Communication in Multi-Robot Systems Based on Bio-Inspired Perception
+    program: Zhejiang Provincial Natural Science Foundation · General Program
+    role: Principal Investigator
+- period: "2026–2027"
+  zh-CN:
+    title: 系统评估反馈与迭代自进化
+    program: 新一代人工智能国家科技重大专项
+    role: 课题负责人
+    parent: AI 驱动的先进制程跨尺度推演与工艺窗口自主发现
+  en:
+    title: System Evaluation, Feedback, and Iterative Self-Evolution
+    program: National Science and Technology Major Project for New Generation Artificial Intelligence
+    role: Task Lead
+    parent: AI-Driven Multiscale Modeling and Autonomous Discovery of Process Windows in Advanced Semiconductor Manufacturing
+- period: "2024–2026"
+  zh-CN:
+    title: 基于广义率失真理论的人机视觉信息渐进编码
+    program: 国家自然科学基金青年科学基金项目（C 类）
+    role: 项目负责人
+  en:
+    title: Progressive Coding of Human-Machine Vision Based on Generalized Rate-Distortion Theory
+    program: National Natural Science Foundation of China · Young Scientists Fund (Category C)
+    role: Principal Investigator
+- period: "2023–2027"
+  zh-CN:
+    title: 多智能体对抗博弈仿真与实体验证
+    program: 国家自然科学基金重大项目
+    role: 子课题负责人
+    parent: 开放环境多智能体群智对抗博弈理论方法及应用
+  en:
+    title: Simulation and Physical Validation of Multi-Agent Adversarial Games
+    program: National Natural Science Foundation of China · Major Program
+    role: Subproject Lead
+    parent: Theory, Methods, and Applications of Multi-Agent Adversarial Games with Swarm Intelligence in Open Environments
+- period: "2023–2025"
+  zh-CN:
+    title: 面向多智能体协作的视觉信息编码
+    program: 博士后创新人才支持计划（博新计划）
+    role: 项目负责人
+  en:
+    title: Visual Information Coding for Multi-Agent Collaboration
+    program: Postdoctoral Innovative Talent Support Program
+    role: Principal Investigator

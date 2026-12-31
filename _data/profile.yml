@@ -6,8 +6,20 @@ en:
   nav: Main navigation
   research: Research
   openings: Openings
-  awards: Awards
+  projects_url: /projects/
+  projects_nav: Projects & Honors
+  projects_title: Research Projects
+  parent_project: Parent project
+  awards: Awards & Honors
   selected: Selected Publications
+  teaching: Teaching
+  teaching_url: /teaching/
+  academic_year: Academic Year
+  spring: Spring
+  summer: Summer
+  tuesday: Tuesday
+  thursday: Thursday
+  friday: Friday
   background: Background
   publications: Publications
   menu: Menu
@@ -38,8 +50,20 @@ zh-CN:
   nav: 主导航
   research: 研究方向
   openings: 招生招聘
-  awards: 奖励荣誉
+  projects_url: /zh/projects/
+  projects_nav: 项目与荣誉
+  projects_title: 科研项目
+  parent_project: 所属项目
+  awards: 奖励与荣誉
   selected: 代表性成果
+  teaching: 教学
+  teaching_url: /zh/teaching/
+  academic_year: 学年
+  spring: 春学期
+  summer: 夏学期
+  tuesday: 周二
+  thursday: 周四
+  friday: 周五
   background: 个人经历
   publications: 全部成果
   menu: 菜单

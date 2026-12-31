@@ -1,0 +1,24 @@
+{% assign ui = site.data.profile[page.lang] %}
+<main class="wrap" id="profile">
+  <section id="teaching">
+    <h1>{{ ui.teaching }}</h1>
+    {% for schedule in site.data.courses %}
+      <h2 class="academic-year">
+        {% if page.lang == "zh-CN" %}{{ schedule.year }} {{ ui.academic_year }}{% else %}{{ ui.academic_year }} {{ schedule.year }}{% endif %}
+      </h2>
+      <ul>
+        {% for course in schedule.courses %}
+          <li>
+            <span class="term">{{ ui[course.term] }}</span>
+            <h3>{{ course.title[page.lang] | escape }}</h3>
+            <div class="sessions">
+              {% for meeting in course.sessions %}
+                <span>{{ ui[meeting.day] }}{% if page.lang == "zh-CN" %} 第 {{ meeting.periods }} 节{% else %}, Periods {{ meeting.periods }}{% endif %}</span>
+              {% endfor %}
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    {% endfor %}
+  </section>
+</main>

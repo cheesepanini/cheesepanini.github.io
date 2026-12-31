@@ -33,7 +33,7 @@
   </head>
   <body id="top">
     {% assign home = "" %}
-    {% if page.url == ui.catalogue %}{% assign home = ui.home | relative_url %}{% endif %}
+    {% unless page.url == ui.home %}{% assign home = ui.home | relative_url %}{% endunless %}
     <a class="skip" href="#profile">{{ ui.skip }}</a>
     <header>
       <nav class="wrap" aria-label="{{ ui.nav }}">
@@ -41,8 +41,9 @@
         <div class="menu" id="menu">
           <a href="{{ home }}#research-interests">{{ ui.research }}</a>
           <a href="{{ home }}#join-my-team--opportunities">{{ ui.openings }}</a>
-          <a href="{{ home }}#awards">{{ ui.awards }}</a>
+          <a class="projects-link" href="{{ ui.projects_url | relative_url }}"{% if page.url == ui.projects_url %} aria-current="page"{% endif %}>{{ ui.projects_nav | escape }}</a>
           <a href="{{ home }}#publications">{{ ui.selected }}</a>
+          <a class="teaching-link" href="{{ ui.teaching_url | relative_url }}"{% if page.url == ui.teaching_url %} aria-current="page"{% endif %}>{{ ui.teaching }}</a>
           <a href="{{ home }}#background">{{ ui.background }}</a>
         </div>
         {% if page.url == ui.catalogue %}

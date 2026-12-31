@@ -1,0 +1,46 @@
+{% assign ui = site.data.profile[page.lang] %}
+<main class="wrap portfolio" id="profile">
+  <section id="projects">
+    <div class="line">
+      <h1>{{ ui.projects_title }}</h1>
+      <a href="#awards">{{ ui.awards | escape }} ↓</a>
+    </div>
+    <ul>
+      {% for item in site.data.projects %}
+        {% assign project = item[page.lang] %}
+        <li>
+          <span class="period">{{ item.period }}</span>
+          <div>
+            <h3>{{ project.title | escape }}</h3>
+            <p class="funding">{{ project.program | escape }}<strong>{{ project.role | escape }}</strong></p>
+            {% if project.parent %}
+              <p class="parent">{{ ui.parent_project }} · {{ project.parent | escape }}</p>
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+  <section id="awards" class="block">
+    <h2>{{ ui.awards | escape }}</h2>
+    <ul>
+      {% for award in site.data.awards %}
+        {% capture chinese %}{% if award.suffix %}<span>{{ award.zh | escape }}</span><span>{{ award.suffix | escape }}</span>{% else %}{{ award.zh | escape }}{% endif %}{% endcapture %}
+        {% if page.lang == "zh-CN" %}
+          {% assign primary = chinese %}
+          {% assign secondary = award.en | escape %}
+          {% assign other_lang = "en" %}
+        {% else %}
+          {% assign primary = award.en | escape %}
+          {% assign secondary = chinese %}
+          {% assign other_lang = "zh-CN" %}
+        {% endif %}
+        <li>
+          <time>{{ award.year }}</time>
+          {% if award.url %}<a href="{{ award.url | escape }}">{{ primary }}</a>{% else %}<strong>{{ primary }}</strong>{% endif %}
+          <span lang="{{ other_lang }}">{{ secondary }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+</main>

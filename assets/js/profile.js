@@ -153,8 +153,8 @@
   });
   function prepareLanguageLink() {
     const url = new URL(language.pathname, location.origin);
-    const filter = document.querySelector('[data-show][aria-pressed="true"]').dataset.show;
-    if (filter !== "all") url.searchParams.set("filter", filter);
+    const filter = document.querySelector('[data-show][aria-pressed="true"]')?.dataset.show;
+    if (filter && filter !== "all") url.searchParams.set("filter", filter);
     panels.forEach(panel => {
       if (panel.open) url.searchParams.append("open", panelName(panel));
     });
@@ -177,6 +177,15 @@
 
   // Follow existing links even when their target is collapsed or filtered out.
   function revealSection() {
+    // Keep existing homepage bookmarks working after moving honors to a separate page.
+    if (openings && location.hash === "#teaching") {
+      location.replace(menu.querySelector(".teaching-link").href);
+      return;
+    }
+    if (openings && location.hash === "#awards") {
+      location.replace(menu.querySelector(".projects-link").href + "#awards");
+      return;
+    }
     const target = document.getElementById(location.hash.slice(1));
     if (!target) return;
     if (target === openings) openings.open = true;

@@ -1,0 +1,18 @@
+- year: "2026–2027"
+  courses:
+    - term: spring
+      title:
+        zh-CN: 《人工智能发展前沿》
+        en: Frontiers of Artificial Intelligence Development
+      sessions:
+        - day: thursday
+          periods: "1–2"
+        - day: friday
+          periods: "6–7"
+    - term: summer
+      title:
+        zh-CN: 《人工智能赋能科学研究前沿》
+        en: Frontiers of AI for Scientific Research
+      sessions:
+        - day: tuesday
+          periods: "3–4"
