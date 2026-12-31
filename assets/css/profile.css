@@ -366,12 +366,12 @@ h3 {
   color: var(--muted);
   margin-top: 6px;
 }
-#awards ul {
+.awards ul {
   list-style: none;
   margin-top: 15px;
   padding: 0;
 }
-#awards li {
+.awards li {
   border-top: 1px solid var(--line);
   display: grid;
   grid-template-columns: 78px 1fr;
@@ -379,23 +379,23 @@ h3 {
   padding: 12px 0;
   align-items: baseline;
 }
-#awards time {
+.awards time {
   grid-row: 1 / span 2;
   font-weight: 600;
   color: var(--quiet);
   font-variant-numeric: tabular-nums;
 }
-#awards a,
-#awards strong {
+.awards a,
+.awards strong {
   font-weight: 600;
   line-height: 1.4;
 }
-#awards [lang] {
+.awards [lang] {
   text-wrap: balance;
   font-size: 14px;
   color: var(--muted);
 }
-#awards li > :is(span, a, strong) span {
+.awards li > :is(span, a, strong) span {
   display: inline-block;
 }
 nav .menu a[aria-current] {
@@ -405,7 +405,7 @@ nav .menu a[aria-current] {
 .portfolio.wrap {
   padding-bottom: 42px;
 }
-.portfolio #awards li,
+.portfolio .awards li,
 #projects li {
   grid-template-columns: 108px minmax(0, 1fr);
 }
@@ -469,23 +469,23 @@ nav .menu a[aria-current] {
     display: block;
     margin: 3px 0 0;
   }
-  .portfolio #awards li {
+  .portfolio .awards li {
     grid-template-columns: 44px minmax(0, 1fr);
   }
 }
 @media (max-width: 640px) {
-  #awards li {
+  .awards li {
     grid-template-columns: 42px 1fr;
     gap: 4px 10px;
   }
-  #awards time {
+  .awards time {
     font-size: 14px;
   }
-  #awards a,
-  #awards strong {
+  .awards a,
+  .awards strong {
     font-size: 15px;
   }
-  #awards [lang] {
+  .awards [lang] {
     font-size: 13px;
   }
 }
@@ -1182,7 +1182,7 @@ html[lang="zh-CN"] h2 {
 html[lang="zh-CN"] :is(.brief, .opbody, .directions, .bg) p {
   line-height: 1.8;
 }
-html[lang="zh-CN"] #awards [lang] {
+html[lang="zh-CN"] .awards [lang] {
   text-wrap: initial;
 }
 html[lang="zh-CN"] :is(.optext, .brief > p, .directions p, .book-honor) {

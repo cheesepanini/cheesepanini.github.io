@@ -1,0 +1,31 @@
+{% assign entry = include.award %}
+{% capture chinese -%}
+  {%- if include.book -%}
+    {{ include.book.title_zh | escape }}{% unless entry.zh contains "入选" %}获{% endunless %}
+  {%- endif -%}
+  {%- if entry.suffix -%}
+    <span>{{ entry.zh | escape }}</span><span>{{ entry.suffix | escape }}</span>
+  {%- else -%}
+    {{ entry.zh | escape }}
+  {%- endif -%}
+{%- endcapture %}
+{% capture english -%}
+  {%- if include.book -%}
+    <em>{{ include.book.title | split: " (" | first | escape }}</em> —&#32;
+  {%- endif -%}
+  {{ entry.en | escape }}
+{%- endcapture %}
+{% if page.lang == "zh-CN" %}
+  {% assign primary = chinese %}
+  {% assign secondary = english %}
+  {% assign other_lang = "en" %}
+{% else %}
+  {% assign primary = english %}
+  {% assign secondary = chinese %}
+  {% assign other_lang = "zh-CN" %}
+{% endif %}
+<li>
+  <time>{{ entry.year }}</time>
+  {% if entry.url %}<a href="{{ entry.url | escape }}">{{ primary }}</a>{% else %}<strong>{{ primary }}</strong>{% endif %}
+  <span lang="{{ other_lang }}">{{ secondary }}</span>
+</li>

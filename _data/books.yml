@@ -10,7 +10,9 @@
   printing: "13th printing · October 2026"
   printing_zh: "第1版第13次印刷 · 2026年10月22日"
   honors:
-    - en: "China Publishing & Media Journal · July 2026 Book Selection (Popular Science)"
+    - year: 2026
+      other: true
+      en: "China Publishing & Media Journal · July 2026 Book Selection (Popular Science)"
       zh: "入选《中国出版传媒商报》2026年7月好书（科普类）"
       url: https://www.sohu.com/a/1070062017_121418230
     - en: "Tsinghua University Press · 2026 Book of the Year (Textbooks)"
@@ -30,7 +32,9 @@
   printing: "16th printing · November 2026"
   printing_zh: "第1版第16次印刷 · 2026年11月16日"
   honors:
-    - en: "China Publishing & Media Journal · 2025 Book of the Year"
+    - year: 2025
+      other: true
+      en: "China Publishing & Media Journal · 2025 Book of the Year"
       zh: "中国出版传媒商报社“2025商报年度好书”"
       url: https://www.sinobook.com.cn/book/newsdetail.cfm?iCntNo=28633
     - en: "Tsinghua University Press · 2026 Bestselling Computer Science Textbook"
@@ -40,6 +44,8 @@
       url: https://www.tup.com.cn/newsCenter/news?id=14920
     - en: "Tsinghua University Press · 2025 Most Influential Book in Artificial Intelligence"
       zh: "清华大学出版社2025年度人工智能学科最具影响力图书奖"
-    - en: "JD Books · 2025 Readers’ Favorite Education Book"
+    - year: 2025
+      other: true
+      en: "JD Books · 2025 Readers’ Favorite Education Book"
       zh: "京东图书“2025年度最受读者喜爱教育图书”"
       url: https://www.sinobook.com.cn/book/newsdetail.cfm?iCntNo=28633

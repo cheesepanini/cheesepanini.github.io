@@ -21,25 +21,24 @@
       {% endfor %}
     </ul>
   </section>
-  <section id="awards" class="block">
+  <section id="awards" class="block awards">
     <h2>{{ ui.awards | escape }}</h2>
     <ul>
       {% for award in site.data.awards %}
-        {% capture chinese %}{% if award.suffix %}<span>{{ award.zh | escape }}</span><span>{{ award.suffix | escape }}</span>{% else %}{{ award.zh | escape }}{% endif %}{% endcapture %}
-        {% if page.lang == "zh-CN" %}
-          {% assign primary = chinese %}
-          {% assign secondary = award.en | escape %}
-          {% assign other_lang = "en" %}
-        {% else %}
-          {% assign primary = award.en | escape %}
-          {% assign secondary = chinese %}
-          {% assign other_lang = "zh-CN" %}
-        {% endif %}
-        <li>
-          <time>{{ award.year }}</time>
-          {% if award.url %}<a href="{{ award.url | escape }}">{{ primary }}</a>{% else %}<strong>{{ primary }}</strong>{% endif %}
-          <span lang="{{ other_lang }}">{{ secondary }}</span>
-        </li>
+        {% unless award.other %}{% include award-entry.html award=award %}{% endunless %}
+      {% endfor %}
+    </ul>
+  </section>
+  <section id="other-awards" class="block awards">
+    <h2>{{ ui.other_awards | escape }}</h2>
+    <ul>
+      {% for book in site.data.books %}
+        {% for honor in book.honors %}
+          {% if honor.other %}{% include award-entry.html award=honor book=book %}{% endif %}
+        {% endfor %}
+      {% endfor %}
+      {% for award in site.data.awards %}
+        {% if award.other %}{% include award-entry.html award=award %}{% endif %}
       {% endfor %}
     </ul>
   </section>
