@@ -7,6 +7,10 @@
   printing: "13th printing · October 2026"
   printing_zh: "第1版第13次印刷 · 2026年10月22日"
   honors:
+    - en: "Tsinghua University Press · 2026 Book of the Year (Textbooks)"
+      zh: "清华大学出版社2026年度好书·教材类"
+    - en: "Tsinghua University Press · 2026 Bestselling Computer Science Textbook"
+      zh: "清华大学出版社2026年度计算机类畅销教材"
     - en: "China Publishing & Media Journal · July 2026 Book Selection (Popular Science)"
       zh: "入选《中国出版传媒商报》2026年7月好书（科普类）"
       url: https://www.sohu.com/a/1070062017_121418230
@@ -20,6 +24,8 @@
   printing: "16th printing · November 2026"
   printing_zh: "第1版第16次印刷 · 2026年11月16日"
   honors:
+    - en: "Tsinghua University Press · 2026 Bestselling Computer Science Textbook"
+      zh: "清华大学出版社2026年度计算机类畅销教材"
     - en: "Tsinghua University Press · 2025 Book of the Year (General Reading)"
       zh: "清华大学出版社“2025年度好书”（大众阅读类）"
       url: https://www.tup.com.cn/newsCenter/news?id=14920

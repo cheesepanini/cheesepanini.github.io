@@ -21,7 +21,7 @@
                 </p>
               {% endif %}
               {% for honor in book.honors %}
-                {% if forloop.index == 2 %}
+                {% if forloop.index == 3 %}
                   <details>
                     <summary>More honors <span lang="zh-CN">其他荣誉</span></summary>
                 {% endif %}
@@ -33,7 +33,7 @@
                   {% endif %}
                   <span lang="zh-CN">{{ honor.zh | escape }}</span>
                 </p>
-                {% if forloop.last and forloop.index > 1 %}</details>{% endif %}
+                {% if forloop.last and forloop.index > 2 %}</details>{% endif %}
               {% endfor %}
             </div>
           {% endif %}
