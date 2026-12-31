@@ -1,0 +1,61 @@
+- date: "2026-09"
+  url: https://www.cie.org.cn/list_42/16977.html
+  zh-CN:
+    title: 视觉信号的非线性变换编码：表示、量化与效率
+    conference: 第二十三届信号处理学术年会
+    city: 杭州
+  en:
+    title: "Nonlinear Transform Coding of Visual Signals: Representation, Quantization, and Efficiency"
+    conference: 23rd Annual Conference on Signal Processing
+    city: Hangzhou, China
+
+- date: "2026-05"
+  url: https://ccig.csig.org.cn/2026/11571/list.html
+  zh-CN:
+    title: 突破通信瓶颈与环境噪声：复杂环境下的多智能体协同感知增强
+    conference: 中国图像图形大会（CCIG 2026）
+    forum: 复杂场景下基础模型感知理解增强论坛
+    city: 广州
+  en:
+    title: "Overcoming Communication Bottlenecks and Environmental Noise: Enhancing Multi-Agent Collaborative Perception in Complex Environments"
+    conference: Chinese Congress on Image and Graphics (CCIG 2026)
+    forum: Forum on Enhancing Perception and Understanding with Foundation Models in Complex Scenes
+    city: Guangzhou, China
+
+- date: "2026-05"
+  url: https://www.cie.org.cn/list_43/15635.html
+  zh-CN:
+    title: 无人系统协同感知关键技术与验证平台
+    conference: 第二届空天信息技术大会
+    forum: 空间智能与无人自主决策专题论坛
+    city: 桐乡
+  en:
+    title: Key Technologies and a Testbed for Collaborative Perception in Unmanned Systems
+    conference: 2nd Aerospace Information Technology Conference
+    forum: Forum on Spatial Intelligence and Autonomous Decision-Making for Unmanned Systems
+    city: Tongxiang, China
+
+- date: "2025-12"
+  url: https://sj.cast.org.cn/xw/qgxh/XSJL/art/2026/art_2308c2b709925b84af5a888b163d8443.html
+  zh-CN:
+    title: 高保真的高效三维表征压缩
+    conference: 第二届 CAAI 智能传媒技术发展大会
+    forum: 智能传媒理论与技术主题论坛
+    city: 北京
+  en:
+    title: Efficient Compression of High-Fidelity 3D Representations
+    conference: 2nd CAAI Conference on Intelligent Media Technology (AIMedia 2025)
+    forum: Forum on Intelligent Media Theory and Technology
+    city: Beijing, China
+
+- date: "2025-09"
+  zh-CN:
+    title: 面向对抗博弈的多智能体协同感知技术
+    conference: 第六届中国智能机器人学术年会（CCF CIRAC 2025）
+    forum: 未来无人机论坛
+    city: 南通
+  en:
+    title: Multi-Agent Collaborative Perception for Adversarial Games
+    conference: 6th CCF China Intelligent Robotics Annual Conference (CCF CIRAC 2025)
+    forum: Forum on the Future of UAVs
+    city: Nantong, China

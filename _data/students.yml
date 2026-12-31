@@ -1,0 +1,71 @@
+- heading:
+    zh-CN: 浙江大学
+    en: Zhejiang University
+  cohorts:
+    - year: 2027
+      groups:
+        - degree: preadmitted_phd
+          names:
+            - zh-CN: 徐炜杰
+              en: Weijie Xu
+            - zh-CN: 揭博文
+              en: Bowen Jie
+    - year: 2026
+      groups:
+        - degree: phd
+          names:
+            - zh-CN: 张浩江
+              en: Haojiang Zhang
+            - zh-CN: 田松滔
+              en: Songtao Tian
+- heading:
+    zh-CN: 清华大学
+    en: Tsinghua University
+  note:
+    zh-CN: 协助指导
+    en: Co-mentoring
+  cohorts:
+    - year: 2026
+      groups:
+        - degree: masters
+          names:
+            - zh-CN: 黄墨晗
+              en: Mohan Huang
+    - year: 2025
+      groups:
+        - degree: masters
+          names:
+            - zh-CN: 韦疏桐
+              en: Shutong Wei
+            - zh-CN: 张晶雨
+              en: Jingyu Zhang
+    - year: 2024
+      groups:
+        - degree: masters
+          names:
+            - zh-CN: 曾源昆
+              en: Yuankun Zeng
+            - zh-CN: 王岚锋
+              en: Lanfeng Wang
+    - year: 2023
+      groups:
+        - degree: phd
+          names:
+            - zh-CN: 彭钊翰
+              en: Zhao-Han Peng
+        - degree: masters_completed
+          names:
+            - zh-CN: 金意林
+              en: Yilin Jin
+            - zh-CN: 廖绪涛
+              en: Xutao Liao
+    - year: 2022
+      groups:
+        - degree: combined
+          names:
+            - zh-CN: 柯宇新
+              en: Yuxin Ke
+        - degree: masters_completed
+          names:
+            - zh-CN: 贺男天
+              en: Nantian He

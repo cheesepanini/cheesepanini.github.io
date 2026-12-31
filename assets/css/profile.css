@@ -1209,7 +1209,7 @@ html[lang="zh-CN"] .directions p span {
   }
 }
 
-#teaching {
+#talks {
   padding-bottom: 50px;
 }
 #teaching h2.academic-year {
@@ -1221,11 +1221,14 @@ html[lang="zh-CN"] .directions p span {
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
-#teaching ul {
+#students ul,
+#teaching ul,
+#talks ul {
   list-style: none;
   padding: 0;
 }
-#teaching li {
+#teaching li,
+#talks li {
   display: grid;
   grid-template-columns: 104px minmax(0, 1fr) 35%;
   align-items: baseline;
@@ -1233,7 +1236,27 @@ html[lang="zh-CN"] .directions p span {
   padding: 20px 0;
   border-top: 1px solid var(--line);
 }
-#teaching .term {
+#talks ul {
+  margin-top: 20px;
+}
+#talks li {
+  grid-template-columns: 104px minmax(0, 1fr);
+}
+#talks p {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 15px;
+}
+#talks .talk-city {
+  white-space: nowrap;
+}
+#talks time {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+#students .cohort,
+#teaching .term,
+#talks time {
   color: var(--link);
   font-weight: 600;
   font-size: 15px;
@@ -1266,7 +1289,7 @@ html[lang="zh-CN"] .directions p span {
   }
 }
 @media (max-width: 600px) {
-  #teaching li {
+  #teaching li, #talks li {
     grid-template-columns: 1fr;
   }
   #teaching .sessions {
@@ -1274,7 +1297,129 @@ html[lang="zh-CN"] .directions p span {
     font-size: 14px;
     column-gap: 14px;
   }
-  #teaching .term {
+  #teaching .term, #talks time, #talks p {
     font-size: 14px;
+  }
+}
+
+.teaching-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+}
+#teaching .teaching-jumps a {
+  flex-basis: auto;
+}
+#students h2 {
+  margin-bottom: 20px;
+}
+#students .school {
+  display: grid;
+  grid-template-columns: 25% minmax(0, 1fr);
+  align-items: baseline;
+  border-top: 1px solid var(--line);
+}
+#students h3 {
+  font: 600 18px/1.5 var(--sans);
+  letter-spacing: normal;
+  padding: 0 12px;
+  border-left: 3px solid var(--accent);
+}
+#students h3 span {
+  display: block;
+  margin-top: 3px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--muted);
+}
+#students li, .student-group, .student-names {
+  display: grid;
+  align-items: baseline;
+  gap: 6px 12px;
+}
+#students li {
+  grid-template-columns: 19% minmax(0, 1fr);
+  padding: 15px 0;
+}
+#students li + li {
+  border-top: 1px solid var(--line);
+}
+#students .cohort {
+  font-variant-numeric: tabular-nums;
+}
+.student-group {
+  grid-template-columns: 30% minmax(0, 1fr);
+}
+.student-group + .student-group {
+  margin-top: 9px;
+}
+#students .degree {
+  color: var(--muted);
+  font-size: 15px;
+}
+.student-names {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  font-weight: 600;
+}
+@media (max-width: 960px) {
+  #students .school {
+    display: block;
+    border: none;
+    margin-top: 24px;
+  }
+  #students h3 {
+    padding-left: 10px;
+    margin-bottom: 10px;
+  }
+  #students h3 span {
+    display: inline-block;
+    margin: 0 0 0 12px;
+  }
+  #students li:first-child {
+    border-top: 1px solid var(--line);
+  }
+}
+@media (max-width: 730px) {
+  #students li {
+    grid-template-columns: 84px minmax(0, 1fr);
+    padding: 12px 0;
+  }
+  #students .degree, #students .cohort {
+    font-size: 14px;
+  }
+  html[lang="en"] .student-group {
+    grid-template-columns: 1fr;
+    row-gap: 2px;
+  }
+  html[lang="en"] .student-names {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 16px;
+  }
+}
+@media (max-width: 500px) {
+  #students li {
+    grid-template-columns: 64px minmax(0, 1fr);
+    column-gap: 10px;
+  }
+  html[lang="en"] #students li {
+    grid-template-columns: 77px minmax(0, 1fr);
+  }
+  .student-group {
+    grid-template-columns: 72px minmax(0, 1fr);
+    column-gap: 10px;
+  }
+  .student-names {
+    font-size: 15px;
+    column-gap: 8px;
+  }
+  .student-names span {
+    width: max-content;
+  }
+}
+@media (max-width: 340px) {
+  #students h3 span {
+    display: block;
+    margin-left: 0;
   }
 }

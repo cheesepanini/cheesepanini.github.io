@@ -1,7 +1,13 @@
 {% assign ui = site.data.profile[page.lang] %}
 <main class="wrap" id="profile">
   <section id="teaching">
-    <h1>{{ ui.teaching }}</h1>
+    <div class="line">
+      <h1>{{ ui.teaching }}</h1>
+      <div class="teaching-jumps">
+        <a href="#students">{{ ui.students }} ↓</a>
+        <a href="#talks">{{ ui.talks }} ↓</a>
+      </div>
+    </div>
     {% for schedule in site.data.courses %}
       <h2 class="academic-year">
         {% if page.lang == "zh-CN" %}{{ schedule.year }} {{ ui.academic_year }}{% else %}{{ ui.academic_year }} {{ schedule.year }}{% endif %}
@@ -20,5 +26,48 @@
         {% endfor %}
       </ul>
     {% endfor %}
+  </section>
+  <section id="students" class="block">
+    <h2>{{ ui.students }}</h2>
+    {% for school in site.data.students %}
+      <div class="school">
+        <h3>{{ school.heading[page.lang] | escape }}{% if school.note %}<span>{{ school.note[page.lang] | escape }}</span>{% endif %}</h3>
+        <ul>
+          {% for cohort in school.cohorts %}
+            <li>
+              <span class="cohort">{{ cohort.year }}{% if page.lang == "zh-CN" %} 级{% else %} entry{% endif %}</span>
+              <div>
+                {% for group in cohort.groups %}
+                  <div class="student-group">
+                    <span class="degree">{{ ui[group.degree] }}</span>
+                    <span class="student-names">
+                      {% for person in group.names %}
+                        <span>{{ person[page.lang] | escape }}</span>
+                      {% endfor %}
+                    </span>
+                  </div>
+                {% endfor %}
+              </div>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+  </section>
+  <section id="talks" class="block">
+    <h2>{{ ui.talks }}</h2>
+    <ul>
+      {% for entry in site.data.conference_talks %}
+        {% assign talk = entry[page.lang] %}
+        <li>
+          <time datetime="{{ entry.date }}">{{ entry.date }}</time>
+          <div>
+            <h3>{{ talk.title | escape }}</h3>
+            <p>{% if entry.url %}<a href="{{ entry.url | escape }}">{{ talk.conference | escape }}</a>{% else %}{{ talk.conference | escape }}{% endif %} <span class="talk-city">· {{ talk.city | escape }}</span></p>
+            {% if talk.forum %}<p>{{ talk.forum | escape }}</p>{% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
   </section>
 </main>
