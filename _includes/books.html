@@ -1,45 +1,59 @@
 <ul>
   {% for book in site.data.books %}
+    {% assign title = book.title %}
+    {% assign authors = book.authors %}
+    {% assign details = book.details %}
+    {% if page.lang == "zh-CN" %}
+      {% assign title = book.title_zh | default: title %}
+      {% assign authors = book.authors_zh | default: authors %}
+      {% assign details = book.details_zh | default: details %}
+    {% endif %}
     <li id="books-{{ book.year }}">
       <div class="venue"><b>{{ book.year }}</b></div>
       <div class="cite">
-        {% capture title_link %}<a href="{{ book.publisher | escape }}">{{ book.title | escape }}</a>{% endcapture %}
+        {% capture title_link %}<a href="{{ book.publisher | escape }}">{{ title | escape }}</a>{% endcapture %}
         {% if include.selected %}
           <h4>{{ title_link }}</h4>
         {% else %}
           <h3>{{ title_link }}</h3>
         {% endif %}
-        {{ book.authors | markdownify }}
+        {{ authors | markdownify }}
         {% unless include.selected %}
-          <p class="reference">{{ book.details | escape }}</p>
+          <p class="reference">{{ details | escape }}</p>
           {% if book.printing or book.honors %}
             <div class="book-info">
               {% if book.printing %}
                 <p class="printing">
-                  <strong>{{ book.printing | escape }}</strong>
-                  <span lang="zh-CN">{{ book.printing_zh | escape }}</span>
+                  {% if page.lang == "zh-CN" %}
+                    <strong>{{ book.printing_zh | escape }}</strong>
+                  {% else %}
+                    <strong>{{ book.printing | escape }}</strong>
+                    <span lang="zh-CN">{{ book.printing_zh | escape }}</span>
+                  {% endif %}
                 </p>
               {% endif %}
               {% for honor in book.honors %}
                 {% if forloop.index == 3 %}
                   <details>
-                    <summary>More honors <span lang="zh-CN">其他荣誉</span></summary>
+                    <summary>{% if page.lang == "en" %}More honors {% endif %}<span lang="zh-CN">其他荣誉</span></summary>
                 {% endif %}
                 <p class="book-honor">
+                  {% assign honor_name = honor.en %}
+                  {% if page.lang == "zh-CN" %}{% assign honor_name = honor.zh %}{% endif %}
                   {% if honor.url %}
-                    <a href="{{ honor.url | escape }}">{{ honor.en | escape }}</a>
+                    <a href="{{ honor.url | escape }}">{{ honor_name | escape }}</a>
                   {% else %}
-                    {{ honor.en | escape }}
+                    {{ honor_name | escape }}
                   {% endif %}
-                  <span lang="zh-CN">{{ honor.zh | escape }}</span>
+                  {% if page.lang == "en" %}<span lang="zh-CN">{{ honor.zh | escape }}</span>{% endif %}
                 </p>
                 {% if forloop.last and forloop.index > 2 %}</details>{% endif %}
               {% endfor %}
             </div>
           {% endif %}
           <p class="resources">
-            <a href="{{ book.publisher | escape }}">Publisher</a>
-            <a href="{{ book.jd | escape }}">JD Link</a>
+            <a href="{{ book.publisher | escape }}">{{ ui.publisher }}</a>
+            <a href="{{ book.jd | escape }}">{{ ui.jd }}</a>
           </p>
         {% endunless %}
       </div>

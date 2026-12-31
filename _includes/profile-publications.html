@@ -1,0 +1,38 @@
+{% assign ui = site.data.profile[page.lang] %}
+<main class="wrap catalogue" id="profile">
+  <div class="line">
+    <h1>{{ ui.publications }}</h1>
+    {% if site.author.googlescholar %}
+      <a href="{{ site.author.googlescholar | escape }}">Google Scholar ↗</a>
+    {% endif %}
+  </div>
+  <div class="tools">
+    <div class="filters" role="group" aria-label="{{ ui.filter }}">
+      <button data-show="all" aria-pressed="true">{{ ui.all }} <span></span></button>
+      <button data-show="journ" aria-pressed="false">{{ ui.journ }} <span></span></button>
+      <button data-show="conf" aria-pressed="false">{{ ui.conf }} <span></span></button>
+      <button data-show="books" aria-pressed="false">{{ ui.books }} <span></span></button>
+    </div>
+    <span class="star">* {{ ui.corresponding }}</span>
+  </div>
+  <div class="catalogue-body">
+    <div class="year-index" role="navigation" aria-label="{{ ui.year_index }}" hidden>
+      <div class="year-links"></div>
+      <label>{{ ui.jump }} <select></select></label>
+    </div>
+    <div class="publication-groups">
+      <section class="group" data-kind="journ">
+        <h2 id="i-journal-papers">{{ ui.journals }}</h2>
+        {% include papers.html category="journals" %}
+      </section>
+      <section class="group" data-kind="conf">
+        <h2 id="ii-conference-papers">{{ ui.conferences }}</h2>
+        {% include papers.html category="conferences" %}
+      </section>
+      <section class="group" data-kind="books">
+        <h2 id="iii-books">{{ ui.books }}</h2>
+        {% include books.html %}
+      </section>
+    </div>
+  </div>
+</main>

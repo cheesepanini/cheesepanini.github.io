@@ -1,11 +1,16 @@
 ---
 ---
 <!doctype html>
-<html lang="en">
+<html lang="{{ page.lang }}">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {% include seo.html %}
+    {% assign ui = site.data.profile[page.lang] %}
+    {% assign english_path = page.url | remove_first: "/zh" %}
+    {% assign chinese_path = english_path | prepend: "/zh" %}
+    <link rel="alternate" hreflang="en" href="{{ english_path | absolute_url }}" />
+    <link rel="alternate" hreflang="zh-CN" href="{{ chinese_path | absolute_url }}" />
     <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}" />
     <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}" />
     <link
@@ -28,27 +33,32 @@
   </head>
   <body id="top">
     {% assign home = "" %}
-    {% unless page.url == "/" %}{% assign home = "/" | relative_url %}{% endunless %}
-    <a class="skip" href="#profile">Skip to content</a>
+    {% if page.url == ui.catalogue %}{% assign home = ui.home | relative_url %}{% endif %}
+    <a class="skip" href="#profile">{{ ui.skip }}</a>
     <header>
-      <nav class="wrap" aria-label="Main navigation">
-        <a class="brand" href="{{ home }}#top">{{ site.author.name }}</a>
+      <nav class="wrap" aria-label="{{ ui.nav }}">
+        <a class="brand" href="{{ home }}#top">{{ ui.name }}</a>
         <div class="menu" id="menu">
-          <a href="{{ home }}#research-interests">Research</a>
-          <a href="{{ home }}#join-my-team--opportunities">Openings</a>
-          <a href="{{ home }}#awards">Awards</a>
-          <a href="{{ home }}#publications">Selected Publications</a>
-          <a href="{{ home }}#background">Background</a>
+          <a href="{{ home }}#research-interests">{{ ui.research }}</a>
+          <a href="{{ home }}#join-my-team--opportunities">{{ ui.openings }}</a>
+          <a href="{{ home }}#awards">{{ ui.awards }}</a>
+          <a href="{{ home }}#publications">{{ ui.selected }}</a>
+          <a href="{{ home }}#background">{{ ui.background }}</a>
         </div>
-        {% if page.url == "/publications/" %}
-          <a class="all" aria-current="page" href="#top">Publications</a>
+        {% if page.url == ui.catalogue %}
+          <a class="all" aria-current="page" href="#top">{{ ui.publications }}</a>
         {% else %}
-          <a class="all" href="{{ '/publications/' | relative_url }}">Publications <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          <a class="all" href="{{ ui.catalogue | relative_url }}">{{ ui.publications }} <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
         {% endif %}
-        <button class="switch" aria-label="Dark mode" title="Dark mode" aria-pressed="false">
+        {% if page.lang == "zh-CN" %}
+          <a class="language" lang="en" hreflang="en" href="{{ english_path | relative_url }}">English</a>
+        {% else %}
+          <a class="language" lang="zh-CN" hreflang="zh-CN" href="{{ chinese_path | relative_url }}">中文</a>
+        {% endif %}
+        <button class="switch" aria-label="{{ ui.dark }}" title="{{ ui.dark }}" data-dark="{{ ui.dark }}" data-light="{{ ui.light }}" aria-pressed="false">
           <svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A9 9 0 0 1 9.8 3.5 9 9 0 1 0 20.5 14.2Z"/></svg><svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
         </button>
-        <button id="hamb" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+        <button id="hamb" aria-expanded="false" aria-controls="menu" aria-label="{{ ui.menu }}">
           <svg aria-hidden="true" class="icon bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg>
         </button>
       </nav>
@@ -56,10 +66,10 @@
     {{ content }}
     <footer>
       <div class="wrap">
-        <span>© {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
-        <a href="{{ '/sitemap/' | relative_url }}">Sitemap</a>
-        <a href="{{ '/feed.xml' | relative_url }}">Feed</a>
-        <a href="#top">Back to top <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
+        <span>© {{ site.time | date: "%Y" }} {{ ui.name }}</span>
+        <a href="{{ '/sitemap/' | relative_url }}">{{ ui.sitemap }}</a>
+        <a href="{{ '/feed.xml' | relative_url }}">{{ ui.feed }}</a>
+        <a href="#top">{{ ui.top }} <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
       </div>
     </footer>
   </body>

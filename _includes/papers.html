@@ -28,7 +28,7 @@
       <b>{{ abbreviation | escape }}</b>{% if include.selected %} {{ item.year }}{% endif %}
       {% if item.presentation %}<span>{{ item.presentation | escape }}</span>{% endif %}
     </div>
-    <div class="cite">
+    <div class="cite" lang="en">
       <h4>{% if paper_url %}<a href="{{ paper_url | escape }}">{{ title_html }}</a>{% else %}{{ title_html }}{% endif %}</h4>
       <p>{{ authors }}</p>
       {% unless include.selected %}
@@ -36,7 +36,7 @@
         {% if item.doi or item.paper or item.pdf %}
           <p class="resources">
             {% if item.doi %}<a href="https://doi.org/{{ item.doi | escape }}">DOI: {{ item.doi | escape }}</a>{% endif %}
-            {% if item.paper %}<a href="{{ item.paper | escape }}">Paper</a>{% endif %}
+            {% if item.paper %}<a lang="{{ page.lang }}" href="{{ item.paper | escape }}">{{ ui.paper }}</a>{% endif %}
             {% if item.pdf %}<a href="{{ item.pdf | escape }}">PDF</a>{% endif %}
           </p>
         {% endif %}

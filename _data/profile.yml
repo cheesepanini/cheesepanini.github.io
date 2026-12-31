@@ -1,0 +1,64 @@
+en:
+  name: Shaohui Li
+  home: /
+  catalogue: /publications/
+  skip: Skip to content
+  nav: Main navigation
+  research: Research
+  openings: Openings
+  awards: Awards
+  selected: Selected Publications
+  background: Background
+  publications: Publications
+  menu: Menu
+  dark: Dark mode
+  light: Light mode
+  sitemap: Sitemap
+  feed: Feed
+  top: Back to top
+  filter: Filter publications
+  all: All
+  conf: Conferences
+  journ: Journals
+  books: Books
+  conferences: Conference Papers
+  journals: Journal Papers
+  corresponding: Corresponding author
+  year_index: Publications by year
+  jump: Jump to year
+  view_all: View all publications
+  paper: Paper
+  publisher: Publisher
+  jd: JD Link
+zh-CN:
+  name: 李劭辉
+  home: /zh/
+  catalogue: /zh/publications/
+  skip: 跳至正文
+  nav: 主导航
+  research: 研究方向
+  openings: 招生招聘
+  awards: 奖励荣誉
+  selected: 代表性成果
+  background: 个人经历
+  publications: 全部成果
+  menu: 菜单
+  dark: 深色模式
+  light: 浅色模式
+  sitemap: 网站地图
+  feed: 订阅
+  top: 返回顶部
+  filter: 按成果类型筛选
+  all: 全部
+  conf: 会议
+  journ: 期刊
+  books: 著作
+  conferences: 会议论文
+  journals: 期刊论文
+  corresponding: 通讯作者
+  year_index: 按年份浏览成果
+  jump: 跳转至年份
+  view_all: 查看全部成果
+  paper: 论文原文
+  publisher: 出版社
+  jd: 京东

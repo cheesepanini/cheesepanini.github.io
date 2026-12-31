@@ -1,4 +1,7 @@
 - year: 2026
+  title_zh: "《人工智能导论》"
+  authors_zh: "何友、**李劭辉**、李徵等"
+  details_zh: "北京，清华大学出版社，2026 年 6 月。ISBN 9787302720041。"
   title: "Introduction to Artificial Intelligence (人工智能导论)"
   authors: "You He, **Shaohui Li**, Zhi Li, et al."
   details: "Beijing: Tsinghua University Press, June 2026. ISBN 9787302720041."
@@ -16,6 +19,9 @@
       zh: "清华大学出版社2026年度计算机类畅销教材"
 
 - year: 2025
+  title_zh: "《人工智能发展前沿》"
+  authors_zh: "何友、卢湖川、王栋、李徵、陈旭、**李劭辉**"
+  details_zh: "北京，清华大学出版社，2025 年 10 月。ISBN 9787302702849。"
   title: "Frontiers of Artificial Intelligence Development (人工智能发展前沿)"
   authors: "You He, Huchuan Lu, Dong Wang, Zhi Li, Xu Chen, **Shaohui Li**"
   details: "Beijing: Tsinghua University Press, October 2025. ISBN 9787302702849."

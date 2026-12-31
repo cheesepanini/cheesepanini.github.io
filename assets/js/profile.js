@@ -17,7 +17,7 @@
   function applyTheme(dark) {
     document.documentElement.classList.toggle("dark", dark);
     theme.setAttribute("aria-pressed", String(dark));
-    theme.title = dark ? "Light mode" : "Dark mode";
+    theme.title = dark ? theme.dataset.light : theme.dataset.dark;
   }
   applyTheme(preference ? preference === "dark" : systemTheme.matches);
   theme.addEventListener("click", () => {
@@ -119,8 +119,6 @@
   }
   const index = document.querySelector(".year-index");
   const refreshYears = index && setupYearIndex(index);
-  refreshYears?.();
-
   function filterPapers(value) {
     filters.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.show === value)));
     groups.forEach(group => {
@@ -132,8 +130,50 @@
     const type = button.dataset.show;
     const selector = type === "all" ? "[data-kind] li" : '[data-kind="' + type + '"] li';
     button.querySelector("span").textContent = document.querySelectorAll(selector).length;
-    button.addEventListener("click", () => filterPapers(type));
+    button.addEventListener("click", () => {
+      filterPapers(type);
+      const url = new URL(location.href);
+      if (type === "all") url.searchParams.delete("filter");
+      else url.searchParams.set("filter", type);
+      if (document.getElementById(url.hash.slice(1))?.closest("[data-kind][hidden]")) url.hash = "";
+      history.replaceState(history.state, "", url);
+    });
   });
+  const params = new URLSearchParams(location.search);
+  const requested = params.get("filter");
+  filterPapers(Array.from(filters).some(button => button.dataset.show === requested) ? requested : "all");
+
+  // Ordinary links work without JavaScript. Carry the current reading position across languages.
+  const language = document.querySelector(".language");
+  const panels = document.querySelectorAll(".bio, .opps, .book-info details");
+  const panelName = panel => panel.closest("li[id]")?.id || panel.id || "bio";
+  const expanded = params.getAll("open");
+  panels.forEach(panel => {
+    if (expanded.includes(panelName(panel))) panel.open = true;
+  });
+  function prepareLanguageLink() {
+    const url = new URL(language.pathname, location.origin);
+    const filter = document.querySelector('[data-show][aria-pressed="true"]').dataset.show;
+    if (filter !== "all") url.searchParams.set("filter", filter);
+    panels.forEach(panel => {
+      if (panel.open) url.searchParams.append("open", panelName(panel));
+    });
+    const target = document.getElementById(location.hash.slice(1));
+    const visible = target?.getBoundingClientRect();
+    if (visible && visible.height && (scrollY === 0 || (visible.bottom > 60 && visible.top < innerHeight))) {
+      url.hash = target.id;
+    } else if (scrollY > 100) {
+      if (index) url.hash = index.querySelector('[aria-current="location"]')?.hash || "";
+      else {
+        const sections = document.querySelectorAll("#profile > [id], #publications h3[id]");
+        const section = Array.from(sections).findLast(el => el.offsetHeight && el.getBoundingClientRect().top <= 150);
+        if (section) url.hash = section.id;
+      }
+    }
+    language.href = url.href;
+  }
+  language.addEventListener("click", prepareLanguageLink);
+  language.addEventListener("auxclick", prepareLanguageLink);
 
   // Follow existing links even when their target is collapsed or filtered out.
   function revealSection() {

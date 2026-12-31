@@ -3,42 +3,6 @@ layout: profile
 title: "Publications"
 permalink: /publications/
 excerpt: "Journal papers, conference papers and books by Shaohui Li."
+lang: en
 ---
-
-<main class="wrap catalogue" id="profile">
-  <div class="line">
-    <h1>Publications</h1>
-    {% if site.author.googlescholar %}
-      <a href="{{ site.author.googlescholar | escape }}">Google Scholar ↗</a>
-    {% endif %}
-  </div>
-  <div class="tools">
-    <div class="filters" role="group" aria-label="Filter publications">
-      <button data-show="all" aria-pressed="true">All <span></span></button>
-      <button data-show="journ" aria-pressed="false">Journals <span></span></button>
-      <button data-show="conf" aria-pressed="false">Conferences <span></span></button>
-      <button data-show="books" aria-pressed="false">Books <span></span></button>
-    </div>
-    <span class="star">* Corresponding author</span>
-  </div>
-  <div class="catalogue-body">
-    <div class="year-index" role="navigation" aria-label="Publications by year" hidden>
-      <div class="year-links"></div>
-      <label>Jump to year <select></select></label>
-    </div>
-    <div class="publication-groups">
-      <section class="group" data-kind="journ">
-        <h2 id="i-journal-papers">Journal Papers</h2>
-        {% include papers.html category="journals" %}
-      </section>
-      <section class="group" data-kind="conf">
-        <h2 id="ii-conference-papers">Conference Papers</h2>
-        {% include papers.html category="conferences" %}
-      </section>
-      <section class="group" data-kind="books">
-        <h2 id="iii-books">Books</h2>
-        {% include books.html %}
-      </section>
-    </div>
-  </div>
-</main>
+{% include profile-publications.html %}

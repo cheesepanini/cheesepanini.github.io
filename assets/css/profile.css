@@ -105,12 +105,13 @@ footer .wrap {
 }
 nav {
   height: 66px;
-  gap: 30px;
+  gap: 22px;
+  white-space: nowrap;
   font-size: 15px;
   font-weight: 500;
 }
 nav .menu {
-  gap: 30px;
+  gap: 24px;
   margin-left: auto;
 }
 nav .menu a {
@@ -132,7 +133,20 @@ nav .all,
 }
 nav .all {
   border-left: 1px solid var(--line);
-  padding-left: 28px;
+  padding-left: 22px;
+}
+nav .language {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  font-size: 14px;
+  font-weight: 600;
+}
+nav .language::before {
+  content: "";
+  height: 1.1em;
+  border-left: 1px solid var(--line);
+  margin-right: clamp(7px, 1.25vw, 16px);
 }
 nav button {
   display: grid;
@@ -381,7 +395,7 @@ h3 {
   font-size: 14px;
   color: var(--muted);
 }
-#awards [lang] span {
+#awards li > :is(span, a, strong) span {
   display: inline-block;
 }
 #awards + section {
@@ -547,10 +561,10 @@ footer a:last-child {
   }
   nav,
   nav .menu {
-    gap: 20px;
+    gap: 14px;
   }
   nav .all {
-    padding-left: 18px;
+    padding-left: 14px;
   }
 }
 @media (max-width: 900px) {
@@ -852,6 +866,14 @@ footer a:last-child {
     width: calc(100% - 34px);
   }
 }
+@media (max-width: 380px) {
+  nav {
+    gap: 5px;
+  }
+  nav .all .icon {
+    display: none;
+  }
+}
 @media (max-width: 359px) {
   nav .brand {
     font-size: 16px;
@@ -1061,5 +1083,56 @@ footer a:last-child {
   }
   .filters button span {
     display: block;
+  }
+}
+
+/* Chinese profile typography */
+html[lang="zh-CN"] {
+  --sans: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --serif: "Source Han Serif SC", "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
+}
+html[lang="zh-CN"] :is(h1, h2, .brand) {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+html[lang="zh-CN"] h1 {
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.25;
+}
+html[lang="zh-CN"] h1 span {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+html[lang="zh-CN"] h2 {
+  font-size: clamp(23px, 2.6vw, 29px);
+}
+html[lang="zh-CN"] :is(.brief, .opbody, .directions, .bg) p {
+  line-height: 1.8;
+}
+html[lang="zh-CN"] #awards [lang] {
+  text-wrap: initial;
+}
+html[lang="zh-CN"] :is(.optext, .brief > p, .directions p, .book-honor) {
+  text-wrap: balance;
+}
+html[lang="zh-CN"] .brief > p strong,
+html[lang="zh-CN"] .directions p span {
+  white-space: nowrap;
+}
+@media (min-width: 901px) and (max-width: 980px) {
+  nav, nav .menu {
+    gap: 12px;
+  }
+  nav .language::before {
+    margin-right: 10px;
+  }
+}
+@media (max-width: 690px) {
+  html[lang="zh-CN"] h1 span {
+    vertical-align: 2px;
+  }
+  html[lang="zh-CN"] .line a {
+    flex-basis: auto;
   }
 }
