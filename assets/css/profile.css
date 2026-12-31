@@ -352,6 +352,55 @@ h3 {
   color: var(--muted);
   margin-top: 6px;
 }
+#awards ul {
+  list-style: none;
+  margin-top: 15px;
+  padding: 0;
+}
+#awards li {
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 78px 1fr;
+  gap: 2px 12px;
+  padding: 12px 0;
+  align-items: baseline;
+}
+#awards time {
+  grid-row: 1 / span 2;
+  font-weight: 600;
+  color: var(--quiet);
+  font-variant-numeric: tabular-nums;
+}
+#awards a {
+  font-weight: 600;
+  line-height: 1.4;
+}
+#awards [lang] {
+  text-wrap: balance;
+  font-size: 14px;
+  color: var(--muted);
+}
+#awards [lang] span {
+  display: inline-block;
+}
+#awards + section {
+  margin-top: 27px;
+}
+@media (max-width: 640px) {
+  #awards li {
+    grid-template-columns: 42px 1fr;
+    gap: 4px 10px;
+  }
+  #awards time {
+    font-size: 14px;
+  }
+  #awards a {
+    font-size: 15px;
+  }
+  #awards [lang] {
+    font-size: 13px;
+  }
+}
 .line,
 .tools {
   justify-content: space-between;
