@@ -12,6 +12,31 @@
         {{ book.authors | markdownify }}
         {% unless include.selected %}
           <p class="reference">{{ book.details | escape }}</p>
+          {% if book.printing or book.honors %}
+            <div class="book-info">
+              {% if book.printing %}
+                <p class="printing">
+                  <strong>{{ book.printing | escape }}</strong>
+                  <span lang="zh-CN">{{ book.printing_zh | escape }}</span>
+                </p>
+              {% endif %}
+              {% for honor in book.honors %}
+                {% if forloop.index == 2 %}
+                  <details>
+                    <summary>More honors <span lang="zh-CN">其他荣誉</span></summary>
+                {% endif %}
+                <p class="book-honor">
+                  {% if honor.url %}
+                    <a href="{{ honor.url | escape }}">{{ honor.en | escape }}</a>
+                  {% else %}
+                    {{ honor.en | escape }}
+                  {% endif %}
+                  <span lang="zh-CN">{{ honor.zh | escape }}</span>
+                </p>
+                {% if forloop.last and forloop.index > 1 %}</details>{% endif %}
+              {% endfor %}
+            </div>
+          {% endif %}
           <p class="resources">
             <a href="{{ book.publisher | escape }}">Publisher</a>
             <a href="{{ book.jd | escape }}">JD Link</a>

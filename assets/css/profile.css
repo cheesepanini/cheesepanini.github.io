@@ -416,7 +416,7 @@ h3 {
   gap: 12px;
   padding: 16px 0;
 }
-[data-kind="books"] .cite a {
+[data-kind="books"] .cite :is(h3, h4) a {
   word-break: keep-all;
 }
 .group li + li {
@@ -948,6 +948,39 @@ footer a:last-child {
 .catalogue .reference {
   color: var(--quiet);
   font-size: 14px;
+}
+.book-info {
+  margin: 12px 0;
+  padding-left: 14px;
+  border-left: 2px solid var(--line);
+  font-size: 14px;
+}
+.book-info .printing {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+  font-size: inherit;
+}
+.book-info .book-honor {
+  margin-top: 8px;
+  font-size: inherit;
+}
+.book-info p [lang="zh-CN"] {
+  display: block;
+  font-size: 13px;
+  color: var(--quiet);
+}
+.book-info summary {
+  width: fit-content;
+  gap: 8px;
+  margin-top: 7px;
+}
+.book-info summary::after {
+  content: "+";
+}
+.book-info details[open] summary::after {
+  content: "−";
 }
 .catalogue .resources {
   display: flex;
